@@ -1,0 +1,65 @@
+# Toutes les expressions sont des regex appliquées sur du texte en minuscules et SANS accents
+# (sauf les listes *_case_sensitive). Modifier ce fichier fait réévaluer les offres déjà rejetées.
+
+location:
+  include:
+    - '\bparis\b'
+    - 'ile[- ]de[- ]france|\bidf\b|hauts[- ]de[- ]seine|\bval[- ]de[- ]marne\b'
+    - 'la defense|courbevoie|puteaux|nanterre|montrouge|levallois|neuilly[- ]sur[- ]seine'
+    - 'issy[- ]les|boulogne[- ]billancourt|guyancourt|saint[- ]quentin[- ]en[- ]yvelines'
+    - 'pantin|charenton|fontenay[- ]sous[- ]bois|val[- ]de[- ]fontenay|saint[- ]denis'
+  exclude: ['paris, (?:tx|texas|kentucky|tennessee|ontario)']
+
+contract:
+  include:
+    - '\bstages?\b|\bstagiaires?\b'
+    - '\binterns?\b|\binternships?\b|\btrainee\b'
+    - 'off[- ]?cycle|placement analyst|seasonal'
+  # Rejet ferme (« summer » est toléré si le titre dit aussi « off-cycle »)
+  exclude:
+    - '\bsummer (?:\d{4} )?(?:intern|analyst|associate|program)\w*|\bsummer\b|stage d.ete'
+    - '\bspring (?:week|insight|intern)\w*'
+    - 'graduate (?:\w+ )?(?:program|talent|analyst|scheme)\w*'
+    - 'full[- ]time (?:analyst|associate)|permanent contract|contrat permanent'
+    - '\bvolontariat international\b'
+  exclude_case_sensitive: ['\bV\.?I\.?E\b', '\bCDI\b', '\bCDD\b']
+  exclude_unless_internship: ['\balternan\w+|\bapprenti\w*|\bapprenticeship\b|professionnalisation']
+
+duration_months: 6          # « 3-6 mois » et « 6/12 mois » passent ; « 12 mois » ou « 3 mois » non
+
+start:
+  year: 2027
+  ideal_month: 7
+  months: [7, 8, 9, 10, 11, 12]   # S2 2027. Mettre [7] pour n'accepter QUE juillet.
+  alert_when_unknown: true        # offres sans date (fréquent : Barclays, UBS...) -> « à vérifier »
+
+domain:
+  min_description_keywords: 2     # nombre de métiers requis si le titre n'en cite aucun
+  include:
+    M&A: 'm ?& ?a\b|mergers?\b|fusions?[- ]?(?:et |& ?)?acquisitions?|lazardnext'
+    Coverage: '\bcoverage\b|relationship (?:manage\w+|analyst)|charge d.affaires|grands? clients?|grandes entreprises'
+    LevFin / LBO: 'leveraged? financ\w*|levfin|\blbo\b|financial sponsors?|financements? (?:d.acquisition|a effet de levier)'
+    DCM: 'debt capital markets?|\bdcm\b|origination (?:obligataire|bond|debt|credit)|marche primaire|bond origination'
+    ECM: 'equity capital markets?|\bs?ecm\b|\bipo\b'
+    Capital Markets: '\bcapital markets?\b(?! union)|syndicat(?:ion|e)'
+    Project Finance: 'project financ\w*|financements? de projets?|infrastructure financ\w*|energy (?:&|and) (?:real|infra)\w*'
+    Structured Finance: 'structured (?:\w+ )?financ\w*|financements? structures?|asset financ\w*|titrisation|securiti[sz]ation|aviation|shipping|fund financ\w*|financements? de fonds'
+    Credit Analysis: 'credit analy\w*|analyse (?:de )?credit|analyste (?:de )?credit|risque de credit|credit risk'
+    Corporate Banking: 'corporate (?:& investment )?banking|banque d.entreprises?|banque commerciale|commercial banking|global banking'
+    Acquisition Finance: 'acquisition financ\w*'
+    Advisory: '\badvisory\b|conseil (?:en )?(?:dette|financier|m&a|corporate)|haut de bilan|restructuring|restructuration'
+    Investment Banking: 'investment bank(?:ing)?\b|banque d.investissement|corporate finance|banking off[- ]?cycle'
+    Trade & Export Finance: 'trade (?:& |and )?(?:working|financ)\w*|export financ\w*|\beca\b|credit export|transaction banking|cash management|working capital'
+    Real Estate Finance: 'real estate (?:financ|bank|capital)\w*|financements? (?:structures? )?immobiliers?|real assets'
+    Commodity Finance: 'commodit\w+ (?:\w+ )?financ\w*|matieres premieres'
+    Sustainable Finance: 'sustainable (?:bank|financ)\w*|finance durable|green & sustainable'
+  exclude_title:
+    - '\bdevelop(?:peu|er|pement (?:logiciel|informatique))\w*|software|devops|informatique|\bcyber\w*|\btechnolog(?:y|ies) (?:intern|analyst)|big data|data (?:engineer|scien|analy|manage)\w*|\bpmo\b|architect\b'
+    - 'ressources humaines|human resources|recrut\w+|talent acquisition|\bformation\b'
+    - '\baudit\w*|inspection generale|controle (?:interne|permanent|de gestion)|internal control'
+    - 'back[- ]?office|middle[- ]?office|\boperations\b|reglement[- ]livraison|\bcomptab\w+|accounting|gestionnaire'
+    - 'conformite|compliance|\bkyc\b|\baml\b|juriste|\blegal\b|juridique|fiscalist\w*|\btax\b|droit bancaire'
+    - 'banque (?:de detail|privee)|retail bank\w*|private bank\w*|wealth|conseiller\w*|en agence'
+    - 'communication|marketing|evenement\w*|assistante? de direction|achats|procurement'
+    - 'sales (?:and|&) trading|sales, trading|\btrad(?:er|ing)\b|\bquant\w*|global markets|market risk|risque de (?:marche|contrepartie)'
+  exclude_title_case_sensitive: ['\bIT\b', '\bRH\b', '\bHR\b']

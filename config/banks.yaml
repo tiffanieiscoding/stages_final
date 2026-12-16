@@ -1,0 +1,207 @@
+# Une entrée par banque. Les « sources » sont essayées DANS L'ORDRE : on passe à la suivante si la
+# précédente échoue ou ne renvoie rien. Avec « strategy: all », toutes les sources sont fusionnées.
+#
+# engine : workday  -> API JSON publique (POST /wday/cxs/...)
+#          html     -> page rendue côté serveur, lue sans navigateur (TalentSoft, Radancy, SuccessFactors...)
+#          browser  -> Playwright : liens du DOM + JSON reçu en XHR
+#          sitemap  -> sitemap.xml du portail
+# link   : regex d'un lien d'offre ; le groupe (?P<ref>...) est l'identifiant unique.
+# checked: true = structure de la page ou format des liens constaté(e) le 16/12/2026.
+#          false = URL de départ à valider avec la commande « doctor ».
+
+societegenerale:
+  name: Société Générale CIB
+  color: 0xE60028
+  sources:
+    - name: portail
+      engine: browser
+      checked: false
+      urls: ['https://careers.societegenerale.com/en/search', 'https://careers.societegenerale.com/rechercher']
+      link: '/(?:sg_careers_offers_entity|offres-d-emploi|job-offers)/(?P<ref>[\w-]*\d{4,}[\w-]*)'
+    - name: sitemap
+      engine: sitemap
+      checked: false
+      urls: ['https://careers.societegenerale.com/sitemap.xml']
+      link: '/(?:sg_careers_offers_entity|offres-d-emploi|job-offers)/(?P<ref>[\w-]*\d{4,}[\w-]*)'
+
+bnpparibas:
+  name: BNP Paribas CIB
+  color: 0x00915A
+  sources:
+    - name: groupe
+      engine: html
+      checked: true
+      urls: ['https://group.bnpparibas/emploi-carriere/toutes-offres-emploi/stage?page={page}']
+      max_pages: 60
+      link: '/emploi-carriere/offre-emploi/(?P<ref>[\w%.-]+)'
+      card_has_location: true
+      contract: Stage
+
+cacib:
+  name: Crédit Agricole CIB
+  color: 0x007D8F
+  sources:
+    - name: talentsoft
+      engine: html
+      checked: true
+      urls: ['https://jobs.ca-cib.com/offre-de-emploi/liste-offres.aspx?page={page}&LCID=1036']
+      max_pages: 8
+      link: '/offre-de-emploi/emploi-[^?#]*_(?P<ref>\d+)\.aspx'
+      card_has_location: true
+
+natixis:
+  name: Natixis CIB (BPCE)
+  color: 0x581D74
+  strategy: all
+  sources:
+    - name: bpce
+      engine: browser
+      checked: false
+      urls: ['https://recrutement.bpce.fr/offres-emploi?keywords=natixis%20stage', 'https://recrutement.natixis.com/']
+      link: '/(?:job|offre|offres-emploi|jobs)/(?P<ref>[\w%.-]*\d[\w%.-]*)'
+    - name: wttj                       # offres publiées par Natixis sur Welcome to the Jungle
+      engine: browser
+      checked: false
+      urls: ['https://www.welcometothejungle.com/fr/companies/natixis/jobs']
+      link: '/companies/natixis/jobs/(?P<ref>[\w-]+)'
+
+amundi:
+  name: Amundi
+  color: 0x001C4B
+  extra_keywords:                      # Amundi est une société de gestion : périmètre adapté
+    Institutional / Corporate: '\binstitution(?:al|nel)\w*|\bcorporate\b|structuring|private debt|dette privee|blended finance'
+  sources:
+    - name: talentsoft
+      engine: html
+      checked: false                   # fiches constatées, URL de la liste déduite du même outil que CACIB
+      urls: ['https://jobs.amundi.com/offre-de-emploi/liste-offres.aspx?page={page}&LCID=1036', 'https://jobs.amundi.com/job/list-of-jobs.aspx?page={page}&LCID=2057']
+      max_pages: 8
+      link: '/(?:job|offre-de-emploi)/(?:job|emploi)-[^?#]*_(?P<ref>\d+)\.aspx'
+      card_has_location: true
+
+lazard:
+  name: Lazard
+  color: 0x1B365D
+  strategy: all
+  sources:
+    - name: talnet
+      engine: html
+      checked: false
+      urls: ['https://lazard-careers.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/candidate/jobboard/vacancy/2/adv/']
+      link: '/opp/(?P<ref>\d+)-'
+    - name: site
+      engine: browser
+      checked: false
+      urls: ['https://lazard.com/about-lazard/locations/france/financial-advisory-careers/?lang=fr']
+      link: '(?:/opp/|/job/|/jobs/|/requisitions/)[^?#]*?(?P<ref>[A-Z_-]*\d{3,}[\w-]*)'
+    - name: iagora                     # relais public des offres Lazard
+      engine: html
+      checked: false
+      urls: ['https://www.iagora.com/work/en/internships/at-Lazard-8901']
+      link: '/work/en/offer/[\w-]+/(?P<ref>\d+)'
+
+bankofamerica:
+  name: Bank of America
+  color: 0x012169
+  sources:
+    - name: students
+      engine: browser
+      checked: false                   # format des fiches constaté, URL de recherche à valider
+      urls: ['https://careers.bankofamerica.com/en-us/students/job-search?search=Paris', 'https://careers.bankofamerica.com/en-us/students/job-search']
+      link: '/students/job-detail/(?P<ref>\d+)/'
+
+citi:
+  name: Citi
+  color: 0x056DAE
+  sources:
+    - name: radancy
+      engine: html
+      checked: true
+      urls: ['https://jobs.citi.com/location/ile-de-france-region-jobs/287/3017382-3012874/3']
+      link: '/job/[^/]+/[^/]+/287/(?P<ref>\d+)'
+      location: Paris, Île-de-France
+    - name: workday
+      engine: workday
+      checked: false
+      host: https://citi.wd5.myworkdayjobs.com
+      tenant: citi
+      site: '2'
+      search: Paris internship
+
+barclays:
+  name: Barclays
+  color: 0x00AEEF
+  sources:
+    - name: workday
+      engine: workday
+      checked: false
+      host: https://barclays.wd3.myworkdayjobs.com
+      tenant: barclays
+      site: External_Career_Site_Barclays
+      search: Paris
+    - name: radancy
+      engine: html
+      checked: false                   # format des fiches constaté
+      urls: ['https://search.jobs.barclays/search-jobs/Paris/13015/{page}']
+      max_pages: 5
+      link: '/job/paris/[^/]+/13015/(?P<ref>\d+)'
+      location: Paris, Île-de-France
+
+deutschebank:
+  name: Deutsche Bank
+  color: 0x0018A8
+  sources:
+    - name: workday
+      engine: workday
+      checked: false
+      host: https://db.wd3.myworkdayjobs.com
+      tenant: db
+      site: DBWebsite
+      search: Paris intern
+    - name: careers
+      engine: browser
+      checked: false
+      urls: ['https://careers.db.com/students-graduates/search-programmes/', 'https://careers.db.com/professionals/search-roles/']
+      link: '(?:job|/programme)/(?P<ref>\d{3,})'
+
+santander:
+  name: Santander CIB
+  color: 0xEC0000
+  sources:
+    - name: workday
+      engine: workday
+      checked: false
+      host: https://santander.wd3.myworkdayjobs.com
+      tenant: santander
+      site: SantanderCareers
+      search: Paris
+
+hsbc:
+  name: HSBC
+  color: 0xDB0011
+  strategy: all
+  sources:
+    - name: successfactors
+      engine: html
+      checked: false                   # fiches constatées, URL de recherche standard SuccessFactors
+      urls: ['https://apply.careers.hsbc.com/search/?q=&locationsearch=Paris&startrow={offset}']
+      page_size: 25
+      max_pages: 4
+      link: '/job/[^?#]+/(?P<ref>\d{6,})'
+    - name: emergingtalent             # stages et programmes étudiants
+      engine: html
+      checked: false
+      urls: ['https://apply.careers.hsbc.com/emergingtalent/search/?q=&locationsearch=France&startrow={offset}']
+      page_size: 25
+      max_pages: 4
+      link: '/emergingtalent/job/[^?#]+/(?P<ref>\d{6,})'
+
+ubs:
+  name: UBS
+  color: 0xE60000
+  sources:
+    - name: brassring
+      engine: browser
+      checked: false
+      urls: ['https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5131', 'https://jobs.ubs.com/TGnewUI/Search/Home/Home?partnerid=25008&siteid=5012']
+      link: '(?:jobDetails=|jobid=)(?P<ref>\d+)'

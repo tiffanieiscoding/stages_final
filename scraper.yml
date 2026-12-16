@@ -1,0 +1,58 @@
+name: Veille stages CIB
+
+on:
+  schedule:
+    - cron: "17 * * * *"        # toutes les heures, à h17 (moins de retard qu'à h00)
+  workflow_dispatch:
+    inputs:
+      command:
+        description: Action à lancer
+        type: choice
+        options: [run, doctor, test-discord]
+        default: run
+
+permissions:
+  contents: write               # nécessaire pour committer data/
+
+concurrency:
+  group: veille                 # jamais deux exécutions en même temps
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Cache du navigateur
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - run: python -m playwright install --with-deps chromium
+
+      - name: Exécution
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          COMMAND: ${{ inputs.command || 'run' }}
+        run: python -m cibwatch "$COMMAND"
+
+      - name: Enregistrer la base
+        if: always()            # même si une étape a échoué, pour ne pas renvoyer les mêmes alertes
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "Rien de nouveau"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: mise à jour des offres"
+          git pull --rebase --autostash
+          git push
