@@ -1433,6 +1433,26 @@
   "title": "2027 Q2 Debt Advisory Internship – Frankfurt",
   "url": "https://www.iagora.com/work/en/offer/internship-germany-finance/6681648"
  },
+ "natixis:bpce:assistant-de-clientele-h-f-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Assistant de Clientèle (H/F)",
+  "url": "https://recrutement.bpce.fr/job/assistant-de-clientele-h-f-2"
+ },
+ "natixis:bpce:banquier-ere-prive-e-jpm-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Banquier-ère Privé-e JPM - F/H",
+  "url": "https://recrutement.bpce.fr/job/banquier-ere-prive-e-jpm-f-h-2"
+ },
  "natixis:bpce:banquier-prive-h-f-3": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1503,6 +1523,36 @@
   "title": "CDD Chargé d'Accueil Commercial (H/F) MONISTROL/ ST SIGOLENE ( 43)",
   "url": "https://recrutement.bpce.fr/job/cdd-charge-daccueil-commercial-h-f-monistrol-st-sigolene-43"
  },
+ "natixis:bpce:cdd-conseiller-accueil-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "CDD - Conseiller Accueil (F/H)",
+  "url": "https://recrutement.bpce.fr/job/cdd-conseiller-accueil-f-h-2"
+ },
+ "natixis:bpce:charge-daccueil-commercial-f-h-en-cdd-issoire-63": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Accueil Commercial (F/H) en CDD - Issoire (63)",
+  "url": "https://recrutement.bpce.fr/job/charge-daccueil-commercial-f-h-en-cdd-issoire-63"
+ },
+ "natixis:bpce:charge-daccueil-commercial-f-h-en-cdd-saint-flour15": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Accueil Commercial (F/H) en CDD - Saint Flour(15)",
+  "url": "https://recrutement.bpce.fr/job/charge-daccueil-commercial-f-h-en-cdd-saint-flour15"
+ },
  "natixis:bpce:charge-daffaires-entreprises-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1513,6 +1563,46 @@
   "title": "Chargé d'affaires Entreprises (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-entreprises-f-h-2"
  },
+ "natixis:bpce:charge-daffaires-entreprises-h-f-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'affaires entreprises H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-entreprises-h-f-2"
+ },
+ "natixis:bpce:charge-daffaires-gestion-privee-h-f-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Affaires Gestion Privée H/F - 92",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-gestion-privee-h-f-92"
+ },
+ "natixis:bpce:charge-daffaires-professionnels-h-f-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Affaires Professionnels H/F - 92",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-92"
+ },
+ "natixis:bpce:charge-daffaires-professionnels-pole-sante-h-f-boulogne-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'affaires Professionnels Pôle santé H/F - Boulogne 92",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-pole-sante-h-f-boulogne-92"
+ },
  "natixis:bpce:charge-de-clientele-particulier-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1522,6 +1612,26 @@
   "status": "rejected",
   "title": "Chargé de Clientèle Particulier (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particulier-f-h-2"
+ },
+ "natixis:bpce:charge-de-clientele-particuliers-h-f-22": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-h-f-22"
+ },
+ "natixis:bpce:charge-de-clientele-particuliers-h-f-38": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-h-f-38"
  },
  "natixis:bpce:charge-de-clientele-particuliers-h-f-39": {
   "bank": "natixis",
@@ -1542,6 +1652,36 @@
   "status": "rejected",
   "title": "Chargé de Clientèle Particuliers (H/F)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-h-f-40"
+ },
+ "natixis:bpce:charge-de-clientele-particuliers-h-f-tours-37": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers H/F - TOURS (37)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-h-f-tours-37"
+ },
+ "natixis:bpce:comptable-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Comptable (F/H)",
+  "url": "https://recrutement.bpce.fr/job/comptable-f-h-2"
+ },
+ "natixis:bpce:comptable-technique-assurances-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "métier exclu (comptable)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Comptable Technique Assurances F/H",
+  "url": "https://recrutement.bpce.fr/job/comptable-technique-assurances-f-h-2"
  },
  "natixis:bpce:conseiller-accueil-f-h-2": {
   "bank": "natixis",
@@ -1583,6 +1723,86 @@
   "title": "Conseiller Banque et Assurances H/F",
   "url": "https://recrutement.bpce.fr/job/conseiller-banque-et-assurances-h-f-13"
  },
+ "natixis:bpce:conseiller-clientele-centre-de-relation-a-distance-f-h-merignac-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle - Centre de relation à distance (F/H) - Mérignac",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-centre-de-relation-a-distance-f-h-merignac-2"
+ },
+ "natixis:bpce:conseiller-clientele-des-particuliers-f-h-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle des particuliers F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-des-particuliers-f-h-3"
+ },
+ "natixis:bpce:conseiller-clientele-des-particuliers-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle des particuliers F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-des-particuliers-f-h-4"
+ },
+ "natixis:bpce:conseiller-clientele-des-particuliers-f-h-5": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle des particuliers F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-des-particuliers-f-h-5"
+ },
+ "natixis:bpce:conseiller-clientele-des-particuliers-f-h-6": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle des particuliers F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-des-particuliers-f-h-6"
+ },
+ "natixis:bpce:conseiller-clientele-des-professionnels-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle des professionnels - F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-des-professionnels-f-h-2"
+ },
+ "natixis:bpce:conseiller-clientele-et-accueil-f-h-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle et Accueil (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-et-accueil-f-h-3"
+ },
+ "natixis:bpce:conseiller-clientele-f-h-21": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-f-h-21"
+ },
  "natixis:bpce:conseiller-clientele-f-h-22": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1592,6 +1812,36 @@
   "status": "rejected",
   "title": "Conseiller Clientèle (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-f-h-22"
+ },
+ "natixis:bpce:conseiller-clientele-f-h-25": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-f-h-25"
+ },
+ "natixis:bpce:conseiller-clientele-f-h-27": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-f-h-27"
+ },
+ "natixis:bpce:conseiller-clientele-f-h-28": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-f-h-28"
  },
  "natixis:bpce:conseiller-clientele-f-h-29": {
   "bank": "natixis",
@@ -1673,6 +1923,36 @@
   "title": "Conseiller Clientèle Particuliers (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-f-h-19"
  },
+ "natixis:bpce:conseiller-clientele-particuliers-f-h-8": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle Particuliers (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-f-h-8"
+ },
+ "natixis:bpce:conseiller-clientele-professionnels-f-h-12": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle Professionnels (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-professionnels-f-h-12"
+ },
+ "natixis:bpce:conseiller-clientele-professionnels-f-h-15": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle Professionnels (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-professionnels-f-h-15"
+ },
  "natixis:bpce:conseiller-commercial-accueil-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1682,6 +1962,16 @@
   "status": "rejected",
   "title": "Conseiller Commercial Accueil - F/H",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-accueil-f-h-2"
+ },
+ "natixis:bpce:conseiller-commercial-f-h-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-f-h-3"
  },
  "natixis:bpce:conseiller-commercial-f-h-4": {
   "bank": "natixis",
@@ -1712,6 +2002,16 @@
   "status": "rejected",
   "title": "Conseiller Commercial H/F - Aulnay Centre 93",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-aulnay-centre-93-2"
+ },
+ "natixis:bpce:conseiller-commercial-h-f-levallois-perret-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Levallois-Perret 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-levallois-perret-92"
  },
  "natixis:bpce:conseiller-commercial-h-f-lognes-77": {
   "bank": "natixis",
@@ -1752,6 +2052,16 @@
   "status": "rejected",
   "title": "Conseiller de Clientèle (H/F)",
   "url": "https://recrutement.bpce.fr/job/conseiller-de-clientele-h-f-3"
+ },
+ "natixis:bpce:conseiller-de-clientele-professionnels-confirme-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller de Clientèle Professionnels Confirmé (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-de-clientele-professionnels-confirme-f-h-2"
  },
  "natixis:bpce:conseiller-ere-de-clientele-professionnels-f-h-2": {
   "bank": "natixis",
@@ -1803,6 +2113,16 @@
   "title": "Conseiller Financier H/F - Les Lilas (93)",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-les-lilas-93"
  },
+ "natixis:bpce:conseiller-financier-h-f-montrouge-92-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Montrouge 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-montrouge-92-2"
+ },
  "natixis:bpce:conseiller-particulier-a-distance-f-h-angers-49": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1822,6 +2142,16 @@
   "status": "rejected",
   "title": "Conseiller Professionnel (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-professionnel-f-h-4"
+ },
+ "natixis:bpce:data-engineer-ia-genai-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Data Engineer IA / GenAI F/H",
+  "url": "https://recrutement.bpce.fr/job/data-engineer-ia-genai-f-h-2"
  },
  "natixis:bpce:directeur-dagence-f-h-3": {
   "bank": "natixis",
@@ -1843,6 +2173,46 @@
   "title": "Directeur d'Agence (F/H)",
   "url": "https://recrutement.bpce.fr/job/directeur-dagence-f-h-7"
  },
+ "natixis:bpce:directeur-de-centre-daffaires-entreprises-chartres-28-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Directeur de Centre d'Affaires Entreprises Chartres (28) - F/H",
+  "url": "https://recrutement.bpce.fr/job/directeur-de-centre-daffaires-entreprises-chartres-28-f-h"
+ },
+ "natixis:bpce:gestionnaire-clientele-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire Clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-clientele-f-h-2"
+ },
+ "natixis:bpce:gestionnaire-clientele-h-f-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire Clientèle H/F",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-clientele-h-f-2"
+ },
+ "natixis:bpce:gestionnaire-clientele-h-f-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire Clientèle H/F",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-clientele-h-f-3"
+ },
  "natixis:bpce:gestionnaire-de-clientele-h-f-10": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1853,6 +2223,16 @@
   "title": "Gestionnaire de Clientèle H/F",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-h-f-10"
  },
+ "natixis:bpce:gestionnaire-de-clientele-h-f-8": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "GESTIONNAIRE DE CLIENTELE (H/F)",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-h-f-8"
+ },
  "natixis:bpce:gestionnaire-de-clientele-h-f-9": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1862,6 +2242,26 @@
   "status": "rejected",
   "title": "Gestionnaire de Clientèle (H/F)",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-h-f-9"
+ },
+ "natixis:bpce:gestionnaire-de-clientele-particuliers-f-h-cdi-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire de Clientèle Particuliers F/H - CDI",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-particuliers-f-h-cdi-3"
+ },
+ "natixis:bpce:gestionnaire-middle-office-titres-f-h-cdd-12-mois-nwm": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire Middle Office Titres (F/H) CDD 12 mois - NWM",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-middle-office-titres-f-h-cdd-12-mois-nwm"
  },
  "natixis:bpce:product-owner-dm-production-bancaire-f-h-2": {
   "bank": "natixis",
@@ -1883,6 +2283,26 @@
   "title": "Responsable Clientèle H/F",
   "url": "https://recrutement.bpce.fr/job/responsable-clientele-h-f-3"
  },
+ "natixis:bpce:responsable-projet-talent-management-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Responsable projet Talent Management F/H",
+  "url": "https://recrutement.bpce.fr/job/responsable-projet-talent-management-f-h-2"
+ },
+ "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - 92",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-92"
+ },
  "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-chatillon-92": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1893,6 +2313,16 @@
   "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Chatillon 92",
   "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-chatillon-92"
  },
+ "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-clichy-92-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Clichy 92",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-clichy-92-2"
+ },
  "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-paris-75-ouest": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1902,6 +2332,56 @@
   "status": "rejected",
   "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Paris 75 Ouest",
   "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-paris-75-ouest"
+ },
+ "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-suresnes-92-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Suresnes 92",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-suresnes-92-2"
+ },
+ "natixis:bpce:second-dagence-responsable-de-clientele-patrimoniale-h-f-rueil-centre-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Responsable de Clientèle Patrimoniale H/F - Rueil Centre 92",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-responsable-de-clientele-patrimoniale-h-f-rueil-centre-92"
+ },
+ "natixis:bpce:stage-6-mois-analyste-corporate-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Analyste Corporate F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-corporate-f-h"
+ },
+ "natixis:bpce:stage-6-mois-analyste-expertises-reporting-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Analyste Expertises & Reporting F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-expertises-reporting-f-h"
+ },
+ "natixis:bpce:stage-6-mois-analyste-investissement-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Analyste Investissement F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-analyste-investissement-f-h"
  },
  "natixis:bpce:stage-6-mois-business-analyst-epricing-team-f-h": {
   "bank": "natixis",
@@ -1923,6 +2403,55 @@
   "title": "Stage 6 mois - Business Management IT & Ops F/H",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-business-management-it-ops-f-h"
  },
+ "natixis:bpce:stage-6-mois-charge-de-communication-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "métier exclu (communication)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Chargé de Communication F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-charge-de-communication-f-h"
+ },
+ "natixis:bpce:stage-6-mois-chef-de-produits-marketing-junior-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "métier exclu (marketing)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Chef de produits marketing junior F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-chef-de-produits-marketing-junior-f-h"
+ },
+ "natixis:bpce:stage-6-mois-digital-solutions-trade-finance-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Digital Solutions Trade Finance F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-digital-solutions-trade-finance-f-h"
+ },
+ "natixis:bpce:stage-6-mois-expert-en-finance-durable-f-h": {
+  "bank": "natixis",
+  "confirmed": true,
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "keywords": [
+   "Sustainable Finance",
+   "M&A",
+   "Coverage",
+   "Corporate Banking",
+   "Advisory",
+   "Investment Banking"
+  ],
+  "location": "Paris Ile-de-France France",
+  "source": "bpce",
+  "start": "juillet 2027 (07/2027)",
+  "status": "pending",
+  "title": "Stage - 6 mois - Expert en Finance Durable F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-expert-en-finance-durable-f-h"
+ },
  "natixis:bpce:stage-6-mois-ingenierie-financiere-quantitative-f-h": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1932,6 +2461,35 @@
   "status": "rejected",
   "title": "Stage - 6 mois - Ingénierie Financière Quantitative F/H",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-ingenierie-financiere-quantitative-f-h"
+ },
+ "natixis:bpce:stage-6-mois-investissements-durables-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Investissements Durables F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-investissements-durables-f-h"
+ },
+ "natixis:bpce:stage-6-mois-investment-banking-etnr-industry-group-f-h": {
+  "bank": "natixis",
+  "confirmed": true,
+  "detected_at": "2026-12-17T01:32:22+00:00",
+  "keywords": [
+   "Investment Banking",
+   "M&A",
+   "Coverage",
+   "Credit Analysis",
+   "Corporate Banking",
+   "Advisory"
+  ],
+  "location": "Paris Ile-de-France France",
+  "source": "bpce",
+  "start": "juillet 2027 (07/2027)",
+  "status": "pending",
+  "title": "Stage - 6 mois - Investment Banking - ETNR Industry group F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-investment-banking-etnr-industry-group-f-h"
  },
  "natixis:bpce:stage-charge-daffaires-professionnels-h-f-2": {
   "bank": "natixis",

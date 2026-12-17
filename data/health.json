@@ -3,19 +3,19 @@
   "errors": [
    "students : HTTP 403 sur careers.bankofamerica.com"
   ],
-  "failures": 1
+  "failures": 2
  },
  "deutschebank": {
   "errors": [
    "workday : HTTP 429 sur db.wd3.myworkdayjobs.com",
    "careers : aucune offre lue (page modifiée ?)"
   ],
-  "failures": 1
+  "failures": 2
  },
  "santander": {
   "errors": [
    "workday : HTTP 429 sur santander.wd3.myworkdayjobs.com"
   ],
-  "failures": 1
+  "failures": 2
  }
 }
