@@ -12,13 +12,6 @@
   ],
   "failures": 3
  },
- "natixis": {
-  "errors": [
-   "bpce : aucune offre lue (page modifiée ?)",
-   "wttj : HTTP 403 sur www.welcometothejungle.com"
-  ],
-  "failures": 1
- },
  "santander": {
   "errors": [
    "workday : HTTP 429 sur santander.wd3.myworkdayjobs.com"
