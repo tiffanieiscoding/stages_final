@@ -1,9 +1,9 @@
 {
  "amundi": {
   "errors": [
-   "talentsoft : HTTP 404 sur jobs.amundi.com"
+   "talentsoft : aucune offre lue (page modifiée ?)"
   ],
-  "failures": 1
+  "failures": 2
  },
  "bankofamerica": {
   "errors": [
@@ -13,9 +13,9 @@
  },
  "cacib": {
   "errors": [
-   "talentsoft : HTTP 404 sur jobs.ca-cib.com"
+   "talentsoft : aucune offre lue (page modifiée ?)"
   ],
-  "failures": 1
+  "failures": 2
  },
  "deutschebank": {
   "errors": [
