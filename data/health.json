@@ -3,7 +3,7 @@
   "errors": [
    "talentsoft : aucune offre lue (page modifiée ?)"
   ],
-  "failures": 2
+  "failures": 3
  },
  "bankofamerica": {
   "errors": [
@@ -15,7 +15,7 @@
   "errors": [
    "talentsoft : aucune offre lue (page modifiée ?)"
   ],
-  "failures": 2
+  "failures": 3
  },
  "deutschebank": {
   "errors": [
