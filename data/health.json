@@ -1,9 +1,21 @@
 {
+ "amundi": {
+  "errors": [
+   "talentsoft : HTTP 404 sur jobs.amundi.com"
+  ],
+  "failures": 1
+ },
  "bankofamerica": {
   "errors": [
    "students : HTTP 403 sur careers.bankofamerica.com"
   ],
   "failures": 3
+ },
+ "cacib": {
+  "errors": [
+   "talentsoft : HTTP 404 sur jobs.ca-cib.com"
+  ],
+  "failures": 1
  },
  "deutschebank": {
   "errors": [
