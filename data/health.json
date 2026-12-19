@@ -26,7 +26,7 @@
  },
  "santander": {
   "errors": [
-   "workday : Workday : réponse non JSON"
+   "workday : HTTP 429 sur santander.wd3.myworkdayjobs.com"
   ],
   "failures": 3
  }
