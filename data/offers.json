@@ -9286,6 +9286,16 @@
   "title": "FX Product Controller",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349499"
  },
+ "ubs:brassring:351023": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T07:19:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Premium Advisory Specialist",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351023"
+ },
  "ubs:brassring:351776": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -9295,6 +9305,36 @@
   "status": "rejected",
   "title": "Quality Assurance Automation Engineer",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351776"
+ },
+ "ubs:brassring:351792": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T07:19:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Margin & Lending Core Processing Specialist",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351792"
+ },
+ "ubs:brassring:351825": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T07:19:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Business Analyst & Project Manager",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351825"
+ },
+ "ubs:brassring:351985": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T07:19:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "IB Digital Assets Product Manager",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351985"
  },
  "ubs:brassring:352971": {
   "bank": "ubs",
@@ -9436,6 +9476,16 @@
   "title": "Global Banking - LCM Asia",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354403"
  },
+ "ubs:brassring:354655": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T07:19:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "SAP PaPM (Profitability & Performance Management)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354655"
+ },
  "ubs:brassring:354870": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -9565,5 +9615,15 @@
   "status": "rejected",
   "title": "Group Treasury – Capital Forecasting Specialist",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355682"
+ },
+ "ubs:brassring:355731": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T07:19:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Structured Investments & Options Sales",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355731"
  }
 }
