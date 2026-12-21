@@ -9555,5 +9555,15 @@
   "status": "rejected",
   "title": "Global Banking - Korea",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355675"
+ },
+ "ubs:brassring:355682": {
+  "bank": "ubs",
+  "detected_at": "2026-12-21T01:16:34+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Group Treasury – Capital Forecasting Specialist",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355682"
  }
 }
