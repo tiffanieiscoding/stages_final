@@ -409,6 +409,16 @@
   "title": "Stage Analyste FMCG Infra H/F MARS",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-fmcg-infra-h-f-1"
  },
+ "bnpparibas:groupe:stage-analyste-investissement-utilisateurs-h-f-1": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage - Analyste Investissement & Utilisateurs H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-investissement-utilisateurs-h-f-1"
+ },
  "bnpparibas:groupe:stage-analyste-m-a-h-f": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-18T19:00:27+00:00",
@@ -418,6 +428,16 @@
   "status": "rejected",
   "title": "Stage - Analyste M&A H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-m-a-h-f"
+ },
+ "bnpparibas:groupe:stage-analyste-private-equity-h-f": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage - Analyste Private Equity H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-private-equity-h-f"
  },
  "bnpparibas:groupe:stage-analyste-sectoriel-energie-electrique-h-f": {
   "bank": "bnpparibas",
@@ -519,6 +539,16 @@
   "title": "Stage - Attaché Commercial H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-attache-commercial-h-f-11"
  },
+ "bnpparibas:groupe:stage-business-analyst-referentiel-des-entites-bnpp-h-f": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage – Business Analyst - Référentiel des entités BNPP H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-business-analyst-referentiel-des-entites-bnpp-h-f"
+ },
  "bnpparibas:groupe:stage-charge-d-affaires-entrepreneurs-h-f-2": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -605,6 +635,16 @@
   "status": "rejected",
   "title": "Stage - Chargé de Projets avec les parties prenantes externes H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-charge-de-projets-dialogue-avec-les-parties-prenantes-externes-h-f"
+ },
+ "bnpparibas:groupe:stage-charge-de-relation-client-entreprises-h-f-9": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage - Chargé de Relation Client Entreprises - H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-charge-de-relation-client-entreprises-h-f-9"
  },
  "bnpparibas:groupe:stage-charge-de-soutien-a-l-organisation-h-f": {
   "bank": "bnpparibas",
@@ -1912,6 +1952,16 @@
   "title": "Candidature spontanée 2026",
   "url": "https://recrutement.bpce.fr/job/candidature-spontanee-2026"
  },
+ "natixis:bpce:candidature-spontanee-conseiller-clientele-particuliers-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Candidature spontanée - Conseiller Clientèle Particuliers (F/H)",
+  "url": "https://recrutement.bpce.fr/job/candidature-spontanee-conseiller-clientele-particuliers-f-h-2"
+ },
  "natixis:bpce:candidature-spontanee-conseiller-clientele-particuliers-f-h-3": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1921,6 +1971,16 @@
   "status": "rejected",
   "title": "Candidature spontanée - Conseiller Clientèle Particuliers (F/H)",
   "url": "https://recrutement.bpce.fr/job/candidature-spontanee-conseiller-clientele-particuliers-f-h-3"
+ },
+ "natixis:bpce:candidature-spontanee-conseiller-clientele-professionnels-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Candidature spontanée - Conseiller Clientèle Professionnels (F/H)",
+  "url": "https://recrutement.bpce.fr/job/candidature-spontanee-conseiller-clientele-professionnels-f-h-2"
  },
  "natixis:bpce:candidature-spontanee-conseiller-clientele-professionnels-f-h-3": {
   "bank": "natixis",
@@ -2041,6 +2101,16 @@
   "status": "rejected",
   "title": "Candidature spontanée Conseiller (F/H)",
   "url": "https://recrutement.bpce.fr/job/candidature-spontanee-conseiller-f-h-4"
+ },
+ "natixis:bpce:candidature-spontanee-conseiller-patrimonial-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Candidature spontanée - Conseiller Patrimonial (F/H)",
+  "url": "https://recrutement.bpce.fr/job/candidature-spontanee-conseiller-patrimonial-f-h-2"
  },
  "natixis:bpce:candidature-spontanee-conseiller-patrimonial-f-h-3": {
   "bank": "natixis",
@@ -2762,6 +2832,16 @@
   "title": "Chargé de Clientèle Particuliers F/H - LA LOUPE (28)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-f-h-la-loupe-28"
  },
+ "natixis:bpce:charge-de-clientele-particuliers-f-h-saint-doulchard-18": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers F/H - SAINT DOULCHARD (18)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-f-h-saint-doulchard-18"
+ },
  "natixis:bpce:charge-de-clientele-particuliers-f-h-saint-lubin-des-joncherets-28": {
   "bank": "natixis",
   "detected_at": "2026-12-18T06:39:44+00:00",
@@ -3122,6 +3202,16 @@
   "title": "Chargé de Clientèle Particuliers H/F",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-h-f-41"
  },
+ "natixis:bpce:charge-de-clientele-particuliers-h-f-42": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-h-f-42"
+ },
  "natixis:bpce:charge-de-clientele-particuliers-h-f-5": {
   "bank": "natixis",
   "detected_at": "2026-12-19T07:58:46+00:00",
@@ -3341,6 +3431,16 @@
   "status": "rejected",
   "title": "Chargé d'étude actuarielle F/H - CDD 6 mois",
   "url": "https://recrutement.bpce.fr/job/charge-detude-actuarielle-f-h-cdd-6-mois"
+ },
+ "natixis:bpce:charge-e-de-projet-metiers-credit-a-la-consommation-cdd-6-mois-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé.e de projet métiers – Crédit à la consommation - CDD 6 mois (F/H)",
+  "url": "https://recrutement.bpce.fr/job/charge-e-de-projet-metiers-credit-a-la-consommation-cdd-6-mois-f-h"
  },
  "natixis:bpce:chargee-de-prestations-client-h-f-2": {
   "bank": "natixis",
@@ -3841,6 +3941,16 @@
   "status": "rejected",
   "title": "Conseiller Clientèle et Accueil (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-et-accueil-f-h-3"
+ },
+ "natixis:bpce:conseiller-clientele-et-accueil-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle et accueil (f/h)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-et-accueil-f-h-4"
  },
  "natixis:bpce:conseiller-clientele-f-h-10": {
   "bank": "natixis",
@@ -4751,6 +4861,16 @@
   "status": "rejected",
   "title": "Conseiller clientèle Professionnels (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-professionnels-f-h-15"
+ },
+ "natixis:bpce:conseiller-clientele-professionnels-f-h-16": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle Professionnels (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-professionnels-f-h-16"
  },
  "natixis:bpce:conseiller-clientele-professionnels-f-h-17": {
   "bank": "natixis",
@@ -6332,6 +6452,16 @@
   "title": "Conseiller Privé (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-prive-f-h-2"
  },
+ "natixis:bpce:conseiller-professionnel-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Professionnel (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-professionnel-f-h-2"
+ },
  "natixis:bpce:conseiller-professionnel-f-h-3": {
   "bank": "natixis",
   "detected_at": "2026-12-18T06:39:44+00:00",
@@ -6671,6 +6801,16 @@
   "status": "rejected",
   "title": "Directeur d'agence (H/F)",
   "url": "https://recrutement.bpce.fr/job/directeur-dagence-h-f-6"
+ },
+ "natixis:bpce:directeur-dagence-h-f-7": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Directeur d'Agence H/F",
+  "url": "https://recrutement.bpce.fr/job/directeur-dagence-h-f-7"
  },
  "natixis:bpce:directeur-dagence-h-f-aurillac-15": {
   "bank": "natixis",
@@ -8439,6 +8579,16 @@
   "title": "Stage - 6 mois - Chef de Projets SI F/H",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-chef-de-projets-si-f-h"
  },
+ "natixis:bpce:stage-6-mois-client-relationship-management-officer-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 02/2027, 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Client Relationship management Officer - F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-client-relationship-management-officer-f-h"
+ },
  "natixis:bpce:stage-6-mois-commodity-structured-finance-analyst-f-h": {
   "bank": "natixis",
   "detected_at": "2026-12-18T22:51:26+00:00",
@@ -9446,6 +9596,46 @@
   "title": "Vice President, Operational Risk",
   "url": "https://recrutement.bpce.fr/job/vice-president-operational-risk-2"
  },
+ "societegenerale:portail:analist-business-dwh-trib-performanta-si-conformitate-26000LMA-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Analist business DWH (Trib Performanta si Conformitate) - Innovation / Project / Organization - Bucuresti, Romania",
+  "url": "https://careers.societegenerale.com/en/job-offers/analist-business-dwh-trib-performanta-si-conformitate-26000LMA-en"
+ },
+ "societegenerale:portail:assistant-analyste-risque-de-credit-transverse-2204-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Assistant Analyste Risque de Crédit Transverse - Risques - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-analyste-risque-de-credit-transverse-2204-fr"
+ },
+ "societegenerale:portail:charge-modelisation-risque-de-credit-integration-des-criteres-esg-2206-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Chargé Modélisation Risque de Crédit - Intégration des critères ESG - Risques - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/charge-modelisation-risque-de-credit-integration-des-criteres-esg-2206-fr"
+ },
+ "societegenerale:portail:charge-pilotage-des-provisions-direction-des-risques-2210-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Chargé pilotage des provisions _ Direction des Risques - Risques - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/charge-pilotage-des-provisions-direction-des-risques-2210-fr"
+ },
  "societegenerale:portail:consultant-expert-model-development-26000KKV-en": {
   "bank": "societegenerale",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -9455,6 +9645,26 @@
   "status": "rejected",
   "title": "Consultant Expert - Model development - Risks - Bangalore, India",
   "url": "https://careers.societegenerale.com/en/job-offers/consultant-expert-model-development-26000KKV-en"
+ },
+ "societegenerale:portail:corporate-sales-2202-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Corporate Sales - Corporate & Investment banking - Japan",
+  "url": "https://careers.societegenerale.com/en/job-offers/corporate-sales-2202-en"
+ },
+ "societegenerale:portail:expert-normes-modeles-de-credit-26000MMX-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Expert normes modèles de crédit - Risques - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/expert-normes-modeles-de-credit-26000MMX-fr"
  },
  "societegenerale:portail:expert-trade-surveillance-2092-en": {
   "bank": "societegenerale",
@@ -9625,6 +9835,46 @@
   "status": "rejected",
   "title": "Client Advisor, GWM Hong Kong",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=339847"
+ },
+ "ubs:brassring:339934": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "クライアント アドバイザー Client Advisor (東京/Tokyo)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=339934"
+ },
+ "ubs:brassring:339936": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "クライアント アドバイザー Client Advisor (大阪/Osaka)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=339936"
+ },
+ "ubs:brassring:339937": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "クライアント アドバイザー Client Advisor (名古屋/Nagoya)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=339937"
+ },
+ "ubs:brassring:339938": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Account Manager（ウェルス・マネジメント/営業サポート）",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=339938"
  },
  "ubs:brassring:341631": {
   "bank": "ubs",
@@ -9856,6 +10106,16 @@
   "title": "Rates/FX Valuation Controller",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353838"
  },
+ "ubs:brassring:354187": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Internship in Group Risk Control - Pune",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=354187"
+ },
  "ubs:brassring:354240": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -9915,6 +10175,16 @@
   "status": "rejected",
   "title": "Transaction Monitoring Models - Internship",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354539"
+ },
+ "ubs:brassring:354580": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T15:54:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "APAC FX / Commodities Strategist",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354580"
  },
  "ubs:brassring:354655": {
   "bank": "ubs",
