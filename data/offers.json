@@ -509,6 +509,16 @@
   "title": "Stage - Assistant Chef de Produit H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-chef-de-produit-h-f"
  },
+ "bnpparibas:groupe:stage-assistant-chef-de-projet-digital-h-f": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027, 02/2027, 03/2027, 04/2027, 05/2027, 06/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage - Assistant Chef De Projet Digital H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-chef-de-projet-digital-h-f"
+ },
  "bnpparibas:groupe:stage-assistant-projet-diversite-inclusion-care-h-f": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -851,6 +861,16 @@
   "status": "rejected",
   "title": "Stage Trajectoire Data - Data Usage H/ F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-trajectoire-data-data-usage-h-f"
+ },
+ "bnpparibas:groupe:stagiaire-analyste-transaction-hotels-h-f": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 03/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stagiaire Analyste Transaction Hôtels H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stagiaire-analyste-transaction-hotels-h-f"
  },
  "bnpparibas:groupe:stagiaire-equipe-expertise-conseil-hotels-h-f": {
   "bank": "bnpparibas",
@@ -2592,6 +2612,16 @@
   "title": "Chargé d'Affaires Professionnels H/F - 75 Est",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-75-est-2"
  },
+ "natixis:bpce:charge-daffaires-professionnels-h-f-75-ouest": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Affaires Professionnels H/F - 75 Ouest",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-75-ouest"
+ },
  "natixis:bpce:charge-daffaires-professionnels-h-f-92": {
   "bank": "natixis",
   "detected_at": "2026-12-17T01:32:22+00:00",
@@ -2601,6 +2631,16 @@
   "status": "rejected",
   "title": "Chargé d'Affaires Professionnels H/F - 92",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-92"
+ },
+ "natixis:bpce:charge-daffaires-professionnels-h-f-secteur-meaux-77": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Affaires Professionnels H/F - Secteur Meaux 77",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-secteur-meaux-77"
  },
  "natixis:bpce:charge-daffaires-professionnels-h-f-seine-saint-denis-dr-93": {
   "bank": "natixis",
@@ -2772,6 +2812,16 @@
   "title": "Chargé de Clientèle Particuliers F/H - ANET (28)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-f-h-anet-28"
  },
+ "natixis:bpce:charge-de-clientele-particuliers-f-h-argenton-sur-creuse-36": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers F/H - Argenton-sur-Creuse (36)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-f-h-argenton-sur-creuse-36"
+ },
  "natixis:bpce:charge-de-clientele-particuliers-f-h-bonneval-28": {
   "bank": "natixis",
   "detected_at": "2026-12-18T06:39:44+00:00",
@@ -2851,6 +2901,16 @@
   "status": "rejected",
   "title": "Chargé de Clientèle Particuliers F/H - SAINT LUBIN DES JONCHERETS (28)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-f-h-saint-lubin-des-joncherets-28"
+ },
+ "natixis:bpce:charge-de-clientele-particuliers-f-h-valencay-36": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particuliers F/H - Valençay (36)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particuliers-f-h-valencay-36"
  },
  "natixis:bpce:charge-de-clientele-particuliers-h-f-10": {
   "bank": "natixis",
@@ -5152,6 +5212,16 @@
   "title": "Conseiller Commercial H/F - Aulnay Centre 93",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-aulnay-centre-93-2"
  },
+ "natixis:bpce:conseiller-commercial-h-f-chelles-77": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Chelles 77",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-chelles-77"
+ },
  "natixis:bpce:conseiller-commercial-h-f-cormeilles-en-parisis-95": {
   "bank": "natixis",
   "detected_at": "2026-12-18T00:37:43+00:00",
@@ -5181,6 +5251,16 @@
   "status": "rejected",
   "title": "Découvrir",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-coulommiers-77"
+ },
+ "natixis:bpce:conseiller-commercial-h-f-coulommiers-77-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Coulommiers 77",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-coulommiers-77-2"
  },
  "natixis:bpce:conseiller-commercial-h-f-levallois-perret-92": {
   "bank": "natixis",
@@ -7122,6 +7202,16 @@
   "title": "Gestionnaire de clientèle digital - Tours (37)",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-digital-tours-37"
  },
+ "natixis:bpce:gestionnaire-de-clientele-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire de clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-f-h-2"
+ },
  "natixis:bpce:gestionnaire-de-clientele-f-h-avallon-89": {
   "bank": "natixis",
   "detected_at": "2026-12-17T15:55:47+00:00",
@@ -7182,6 +7272,16 @@
   "title": "Gestionnaire de clientèle (F/H) - Montmorot (39)",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-f-h-montmorot-39-2"
  },
+ "natixis:bpce:gestionnaire-de-clientele-f-h-morteau-25": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire de clientèle (F/H) - Morteau (25)",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-f-h-morteau-25"
+ },
  "natixis:bpce:gestionnaire-de-clientele-f-h-saint-claude-39": {
   "bank": "natixis",
   "detected_at": "2026-12-17T15:55:47+00:00",
@@ -7241,6 +7341,16 @@
   "status": "rejected",
   "title": "Gestionnaire de Clientèle (H/F)",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-h-f-12"
+ },
+ "natixis:bpce:gestionnaire-de-clientele-h-f-13": {
+  "bank": "natixis",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire de Clientèle (H/F)",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-h-f-13"
  },
  "natixis:bpce:gestionnaire-de-clientele-h-f-2": {
   "bank": "natixis",
@@ -9886,6 +9996,16 @@
   "title": "Executive Administrative Assistant",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=341631"
  },
+ "ubs:brassring:345653": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Portfolio Risk Management Associate - Lending",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=345653"
+ },
  "ubs:brassring:347007": {
   "bank": "ubs",
   "detected_at": "2026-12-17T08:26:14+00:00",
@@ -10105,6 +10225,16 @@
   "status": "rejected",
   "title": "Rates/FX Valuation Controller",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353838"
+ },
+ "ubs:brassring:353933": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Junior Settlement Specialist- SETTLEMENT & ASSET TRANSFERS-temp 2 year",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353933"
  },
  "ubs:brassring:354187": {
   "bank": "ubs",
@@ -10355,5 +10485,15 @@
   "status": "rejected",
   "title": "Research - Industrials Associate",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355777"
+ },
+ "ubs:brassring:355809": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T21:28:18+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Product Manager, Sales Pod, Pension Solutions",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355809"
  }
 }
