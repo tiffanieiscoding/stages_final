@@ -11,12 +11,6 @@
   ],
   "failures": 3
  },
- "bnpparibas": {
-  "errors": [
-   "groupe : HTTP 403 sur group.bnpparibas"
-  ],
-  "failures": 1
- },
  "cacib": {
   "errors": [
    "talentsoft : aucune offre lue (page modifiée ?)"

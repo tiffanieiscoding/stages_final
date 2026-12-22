@@ -9616,6 +9616,16 @@
   "title": "x266767 - Audit / Contrôle / Qualité - Luxembourg, Luxembourg",
   "url": "https://careers.societegenerale.com/offres-d-emploi/x266767-26000OA6-fr"
  },
+ "ubs:brassring:339847": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T07:32:15+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, GWM Hong Kong",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=339847"
+ },
  "ubs:brassring:341631": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -10065,5 +10075,15 @@
   "status": "rejected",
   "title": "Structured Investments & Options Sales",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355731"
+ },
+ "ubs:brassring:355777": {
+  "bank": "ubs",
+  "detected_at": "2026-12-22T07:32:15+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Research - Industrials Associate",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355777"
  }
 }
