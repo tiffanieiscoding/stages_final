@@ -329,6 +329,16 @@
   "title": "Stagiaire Gestion Synthétique ETF et Indiciels H/F",
   "url": "https://jobs.amundi.com/offre-de-emploi/emploi-stagiaire-gestion-synthetique-etf-et-indiciels-h-f_118322.aspx"
  },
+ "barclays:radancy:100032501488": {
+  "bank": "barclays",
+  "detected_at": "2026-12-23T02:18:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 02/2024",
+  "source": "radancy",
+  "status": "rejected",
+  "title": "Banking Off Cycle Internship Programme 2027 Paris",
+  "url": "https://search.jobs.barclays/job/paris/banking-off-cycle-internship-programme-2027-paris/13015/100032501488"
+ },
  "barclays:radancy:104673988864": {
   "bank": "barclays",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -10056,6 +10066,16 @@
   "title": "Premium Advisory Specialist",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351023"
  },
+ "ubs:brassring:351242": {
+  "bank": "ubs",
+  "detected_at": "2026-12-23T02:18:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Due Diligence Officer",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351242"
+ },
  "ubs:brassring:351776": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -10296,6 +10316,16 @@
   "title": "Global Banking - LCM Asia",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354403"
  },
+ "ubs:brassring:354526": {
+  "bank": "ubs",
+  "detected_at": "2026-12-23T02:18:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Relationship Manager Banks APAC",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354526"
+ },
  "ubs:brassring:354539": {
   "bank": "ubs",
   "detected_at": "2026-12-21T17:56:31+00:00",
@@ -10325,6 +10355,16 @@
   "status": "rejected",
   "title": "SAP PaPM (Profitability & Performance Management)",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354655"
+ },
+ "ubs:brassring:354811": {
+  "bank": "ubs",
+  "detected_at": "2026-12-23T02:18:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Head Governmental and Regulatory Affairs China",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354811"
  },
  "ubs:brassring:354870": {
   "bank": "ubs",
@@ -10415,6 +10455,16 @@
   "status": "rejected",
   "title": "Intern in HRSD CH Payroll",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355480"
+ },
+ "ubs:brassring:355487": {
+  "bank": "ubs",
+  "detected_at": "2026-12-23T02:18:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Research - APAC Equity - China Leisure & Transport Analyst",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355487"
  },
  "ubs:brassring:355524": {
   "bank": "ubs",
