@@ -2722,6 +2722,16 @@
   "title": "Chargé de clientèle CDD (F/H) - La Roche sur Yon (85)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-cdd-f-h-la-roche-sur-yon-85"
  },
+ "natixis:bpce:charge-de-clientele-cdd-f-h-st-sebastien-sur-loire-44": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T21:58:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de clientèle CDD (F/H) - St Sébastien sur Loire (44)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-cdd-f-h-st-sebastien-sur-loire-44"
+ },
  "natixis:bpce:charge-de-clientele-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-18T13:56:54+00:00",
@@ -3451,6 +3461,16 @@
   "status": "rejected",
   "title": "Chargé de Clientèle Professionnelle (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-professionnelle-f-h-3"
+ },
+ "natixis:bpce:charge-de-clientele-professionnelle-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T21:58:50+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Professionnelle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-professionnelle-f-h-4"
  },
  "natixis:bpce:charge-de-clientele-professionnelle-h-f-2": {
   "bank": "natixis",
