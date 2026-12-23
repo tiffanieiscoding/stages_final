@@ -2442,6 +2442,16 @@
   "title": "Chargé d'affaires entreprises H/F",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-entreprises-h-f-2"
  },
+ "natixis:bpce:charge-daffaires-entreprises-h-f-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'affaires entreprises H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-entreprises-h-f-3"
+ },
  "natixis:bpce:charge-daffaires-entreprises-pme-h-f-2": {
   "bank": "natixis",
   "detected_at": "2026-12-19T07:58:46+00:00",
@@ -2702,6 +2712,16 @@
   "title": "Chargé de clientèle CDD (F/H) - Clisson (44)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-cdd-f-h-clisson-44"
  },
+ "natixis:bpce:charge-de-clientele-cdd-f-h-la-roche-sur-yon-85": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de clientèle CDD (F/H) - La Roche sur Yon (85)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-cdd-f-h-la-roche-sur-yon-85"
+ },
  "natixis:bpce:charge-de-clientele-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-18T13:56:54+00:00",
@@ -2721,6 +2741,16 @@
   "status": "rejected",
   "title": "Chargé de clientèle (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-f-h-3"
+ },
+ "natixis:bpce:charge-de-clientele-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de clientèle (F/H)",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-f-h-4"
  },
  "natixis:bpce:charge-de-clientele-f-h-blain-44": {
   "bank": "natixis",
@@ -2781,6 +2811,16 @@
   "status": "rejected",
   "title": "Chargé de Clientèle (H/F)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-h-f-4"
+ },
+ "natixis:bpce:charge-de-clientele-h-f-5": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle (H/F) -",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-h-f-5"
  },
  "natixis:bpce:charge-de-clientele-particulier-f-h-2": {
   "bank": "natixis",
@@ -3491,6 +3531,16 @@
   "status": "rejected",
   "title": "Découvrir",
   "url": "https://recrutement.bpce.fr/job/charge-de-gestion-tutelles-h-f-stage-2"
+ },
+ "natixis:bpce:charge-de-prestations-client-h-f-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Prestations client H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-de-prestations-client-h-f-2"
  },
  "natixis:bpce:charge-detude-actuarielle-f-h-cdd-6-mois": {
   "bank": "natixis",
@@ -4722,6 +4772,26 @@
   "title": "Conseiller Clientèle Particuliers (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-f-h-24"
  },
+ "natixis:bpce:conseiller-clientele-particuliers-f-h-25": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle Particuliers (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-f-h-25"
+ },
+ "natixis:bpce:conseiller-clientele-particuliers-f-h-26": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle Particuliers (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-f-h-26"
+ },
  "natixis:bpce:conseiller-clientele-particuliers-f-h-3": {
   "bank": "natixis",
   "detected_at": "2026-12-17T20:40:22+00:00",
@@ -4821,6 +4891,16 @@
   "status": "rejected",
   "title": "Conseiller Clientèle Particuliers H/F",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-h-f-4"
+ },
+ "natixis:bpce:conseiller-clientele-particuliers-h-f-5": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Clientèle Particuliers H/F",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-particuliers-h-f-5"
  },
  "natixis:bpce:conseiller-clientele-particuliers-h-f-9": {
   "bank": "natixis",
@@ -6622,6 +6702,16 @@
   "title": "Conseiller Professionnel Junior (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-professionnel-junior-f-h-2"
  },
+ "natixis:bpce:conseillere-clientele-prive-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller(e) clientèle Privé - F/H",
+  "url": "https://recrutement.bpce.fr/job/conseillere-clientele-prive-f-h-2"
+ },
  "natixis:bpce:conseillerere-financierere-secteur-75-ouest": {
   "bank": "natixis",
   "detected_at": "2026-12-19T14:13:22+00:00",
@@ -8011,6 +8101,16 @@
   "status": "rejected",
   "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Clichy 92",
   "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-clichy-92-2"
+ },
+ "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-guyancourt-78": {
+  "bank": "natixis",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Guyancourt 78",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-guyancourt-78"
  },
  "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-le-vesinet-centre-78": {
   "bank": "natixis",
@@ -9726,6 +9826,26 @@
   "title": "Analist business DWH (Trib Performanta si Conformitate) - Innovation / Project / Organization - Bucuresti, Romania",
   "url": "https://careers.societegenerale.com/en/job-offers/analist-business-dwh-trib-performanta-si-conformitate-26000LMA-en"
  },
+ "societegenerale:portail:analyste-credit-analyste-credit-corporate-emea-26000ODY-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Analyste Crédit – Analyste Crédit Corporate (EMEA) - Corporate & Investment banking - Casablanca, Région de Casablanca-Settat, Morocco",
+  "url": "https://careers.societegenerale.com/en/job-offers/analyste-credit-analyste-credit-corporate-emea-26000ODY-en"
+ },
+ "societegenerale:portail:analyste-risques-de-marche-1365-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Analyste risques de marché - Risques - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/analyste-risques-de-marche-1365-fr"
+ },
  "societegenerale:portail:assistant-analyste-risque-de-credit-transverse-2204-fr": {
   "bank": "societegenerale",
   "detected_at": "2026-12-22T15:54:21+00:00",
@@ -9885,6 +10005,16 @@
   "status": "rejected",
   "title": "STAGE ASSISTANT BANQUIER PRIVE - Réseau d'agences et banque en ligne - Lyon, Auvergne-Rhône-Alpes, France",
   "url": "https://careers.societegenerale.com/offres-d-emploi/stage-assistant-banquier-prive-1984-fr"
+ },
+ "societegenerale:portail:stage-banquier-prive-2230-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Stage Banquier Privé - Autres - Grenoble, Auvergne-Rhône-Alpes, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/stage-banquier-prive-2230-fr"
  },
  "societegenerale:portail:structured-products-application-support-analyst-1897-en": {
   "bank": "societegenerale",
@@ -10115,6 +10245,16 @@
   "status": "rejected",
   "title": "Due Diligence Officer",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351242"
+ },
+ "ubs:brassring:351483": {
+  "bank": "ubs",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Divisional Balance Sheet Controller",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351483"
  },
  "ubs:brassring:351776": {
   "bank": "ubs",
@@ -10415,6 +10555,16 @@
   "status": "rejected",
   "title": "Head Governmental and Regulatory Affairs China",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354811"
+ },
+ "ubs:brassring:354836": {
+  "bank": "ubs",
+  "detected_at": "2026-12-23T17:17:39+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "FX Product Controller",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354836"
  },
  "ubs:brassring:354870": {
   "bank": "ubs",
