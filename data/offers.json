@@ -6682,6 +6682,16 @@
   "title": "Conseiller Professionnel (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-professionnel-f-h-5"
  },
+ "natixis:bpce:conseiller-professionnel-f-h-6": {
+  "bank": "natixis",
+  "detected_at": "2026-12-24T10:18:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Professionnel (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-professionnel-f-h-6"
+ },
  "natixis:bpce:conseiller-professionnel-f-h-7": {
   "bank": "natixis",
   "detected_at": "2026-12-19T02:12:14+00:00",
@@ -10276,6 +10286,16 @@
   "title": "Divisional Balance Sheet Controller",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351483"
  },
+ "ubs:brassring:351692": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T10:18:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Sustainability and Climate Risk - Analyst",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351692"
+ },
  "ubs:brassring:351776": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -10556,6 +10576,16 @@
   "title": "APAC FX / Commodities Strategist",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354580"
  },
+ "ubs:brassring:354628": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T10:18:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Sales Assistant - Asset Management",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354628"
+ },
  "ubs:brassring:354655": {
   "bank": "ubs",
   "detected_at": "2026-12-21T07:19:10+00:00",
@@ -10805,5 +10835,15 @@
   "status": "rejected",
   "title": "Product Manager, Sales Pod, Pension Solutions",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355809"
+ },
+ "ubs:brassring:355907": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T10:18:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Account Manager",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355907"
  }
 }
