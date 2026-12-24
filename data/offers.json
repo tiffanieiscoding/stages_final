@@ -10296,6 +10296,16 @@
   "title": "Rates/FX Valuations Control",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=348826"
  },
+ "ubs:brassring:349112": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T22:52:11+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Service Representative (Switching)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349112"
+ },
  "ubs:brassring:349227": {
   "bank": "ubs",
   "detected_at": "2026-12-24T17:20:21+00:00",
@@ -10925,5 +10935,25 @@
   "status": "rejected",
   "title": "Client Account Manager",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355907"
+ },
+ "ubs:brassring:355909": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T22:52:11+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Associate",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355909"
+ },
+ "ubs:brassring:355911": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T22:52:11+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Associate",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355911"
  }
 }
