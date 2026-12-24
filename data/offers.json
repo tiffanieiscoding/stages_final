@@ -7742,6 +7742,16 @@
   "title": "Gestionnaire Middle Office Titres (F/H) CDD 12 mois - NWM",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-middle-office-titres-f-h-cdd-12-mois-nwm"
  },
+ "natixis:bpce:gestionnaire-vie-du-pret-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "métier exclu (gestionnaire)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire Vie du Prêt - F/H",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-vie-du-pret-f-h-2"
+ },
  "natixis:bpce:information-technology-risk-1lod-analyst": {
   "bank": "natixis",
   "detected_at": "2026-12-19T18:28:57+00:00",
@@ -9522,6 +9532,16 @@
   "title": "STAGE - Assistant conseiller clientèle F/H",
   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-f-h-3"
  },
+ "natixis:bpce:stage-assistant-conseiller-clientele-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "métier exclu (conseiller)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "STAGE - Assistant conseiller clientèle F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-f-h-4"
+ },
  "natixis:bpce:stage-business-analyst-f-h-paris-2": {
   "bank": "natixis",
   "detected_at": "2026-12-19T14:13:22+00:00",
@@ -9628,6 +9648,16 @@
   "status": "rejected",
   "title": "Stage – Conseiller Banque et Assurances H/F",
   "url": "https://recrutement.bpce.fr/job/stage-conseiller-banque-et-assurances-h-f-3"
+ },
+ "natixis:bpce:stage-conseiller-banque-et-assurances-h-f-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage – Conseiller Banque et Assurances H/F",
+  "url": "https://recrutement.bpce.fr/job/stage-conseiller-banque-et-assurances-h-f-4"
  },
  "natixis:bpce:stage-departement-securite-financiere-et-anti-blanchiment-h-f-cesson-35": {
   "bank": "natixis",
@@ -9926,6 +9956,36 @@
   "title": "Corporate Sales - Corporate & Investment banking - Japan",
   "url": "https://careers.societegenerale.com/en/job-offers/corporate-sales-2202-en"
  },
+ "societegenerale:portail:custody-issuer-services-employee-26000OE8-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Custody & Issuer Services Employee - Banking operations processing - Milano, Lombardia, Italy",
+  "url": "https://careers.societegenerale.com/en/job-offers/custody-issuer-services-employee-26000OE8-en"
+ },
+ "societegenerale:portail:data-warehouse-dev-engineer-2304-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Data Warehouse Dev Engineer - IT (Information Technology) - Beijing, China",
+  "url": "https://careers.societegenerale.com/en/job-offers/data-warehouse-dev-engineer-2304-en"
+ },
+ "societegenerale:portail:distinguished-technical-lead-first-program-26000N9C-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Distinguished Technical Lead – FIRST Program - IT (Information Technology) - Bangalore, India",
+  "url": "https://careers.societegenerale.com/en/job-offers/distinguished-technical-lead-first-program-26000N9C-en"
+ },
  "societegenerale:portail:expert-normes-modeles-de-credit-26000MMX-fr": {
   "bank": "societegenerale",
   "detected_at": "2026-12-22T15:54:21+00:00",
@@ -10076,6 +10136,16 @@
   "title": "Trainee - Others - Taipei, Taiwan",
   "url": "https://careers.societegenerale.com/en/job-offers/trainee-1993-en"
  },
+ "societegenerale:portail:trainee-2298-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Trainee - Others - Hong Kong",
+  "url": "https://careers.societegenerale.com/en/job-offers/trainee-2298-en"
+ },
  "societegenerale:portail:trainee-power-utilities-infrastructure-ma-fixed-term-26000O9Y-en": {
   "bank": "societegenerale",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -10225,6 +10295,16 @@
   "status": "rejected",
   "title": "Rates/FX Valuations Control",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=348826"
+ },
+ "ubs:brassring:349227": {
+  "bank": "ubs",
+  "detected_at": "2026-12-24T17:20:21+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "IB Counterparty Credit Risk Stress Testing Analyst",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349227"
  },
  "ubs:brassring:349302": {
   "bank": "ubs",
