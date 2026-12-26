@@ -3962,6 +3962,16 @@
   "title": "Chef de Projets et Etudes Comptables (F/H)",
   "url": "https://recrutement.bpce.fr/job/chef-de-projets-et-etudes-comptables-f-h-2"
  },
+ "natixis:bpce:chef-de-projets-recrutement-et-marque-employeur-cdd-6-8-mois-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-26T20:53:05+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chef de Projets recrutement et marque employeur - CDD 6/8 mois (F/H)",
+  "url": "https://recrutement.bpce.fr/job/chef-de-projets-recrutement-et-marque-employeur-cdd-6-8-mois-f-h"
+ },
  "natixis:bpce:chef-de-projets-risques-esg-senior-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-19T18:28:57+00:00",
