@@ -1982,6 +1982,26 @@
   "title": "2027 Q2 Debt Advisory Internship – Frankfurt",
   "url": "https://www.iagora.com/work/en/offer/internship-germany-finance/6681648"
  },
+ "lazard:iagora:6727105": {
+  "bank": "lazard",
+  "detected_at": "2026-12-27T07:11:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "iagora",
+  "status": "rejected",
+  "title": "2027 Q3 or Q4 - Restructuring & Capital Structure Advisory Internship – Frank...",
+  "url": "https://www.iagora.com/work/en/offer/internship-germany-finance/6727105"
+ },
+ "lazard:iagora:6727106": {
+  "bank": "lazard",
+  "detected_at": "2026-12-27T07:11:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "iagora",
+  "status": "rejected",
+  "title": "2027 Q4 - M&A Internship - Frankfurt and Munich",
+  "url": "https://www.iagora.com/work/en/offer/internship-germany-finance/6727106"
+ },
  "natixis:bpce:3966-analyste-risques-de-marche": {
   "bank": "natixis",
   "detected_at": "2026-12-19T14:13:22+00:00",
