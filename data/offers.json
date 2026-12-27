@@ -369,6 +369,24 @@
   "title": "Director, Cash Management Sales (France, Belgium)",
   "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Paris-Origami/Director--Cash-Management-Sales--France--Belgium-_JR-0000097367"
  },
+ "barclays:workday:JR-0000124856": {
+  "bank": "barclays",
+  "confirmed": false,
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "keywords": [
+   "Investment Banking",
+   "M&A",
+   "Coverage",
+   "Advisory"
+  ],
+  "location": "Paris, 52 avenue Hoche",
+  "notified_at": "2026-12-27T23:57:00+00:00",
+  "source": "workday",
+  "start": "2027, mois à vérifier",
+  "status": "notified",
+  "title": "Banking Off Cycle Internship Programme 2027 Paris",
+  "url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Paris-52-avenue-Hoche/Banking-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124856"
+ },
  "bnpparibas:groupe:alternant-e-charge-e-de-methodes-et-qualite-h-f-1": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -1199,6 +1217,16 @@
   "title": "Technical Lead - VP",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/Technical-Lead---VP_R0422761"
  },
+ "deutschebank:workday:R0423878": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Asset and Liability Management (ALM) Specialist - AS",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B7/Asset-Liability-Management--Trading-Structuring-Specialist_R0423878"
+ },
  "deutschebank:workday:R0425743": {
   "bank": "deutschebank",
   "detected_at": "2026-12-25T10:31:49+00:00",
@@ -1218,6 +1246,16 @@
   "status": "rejected",
   "title": "Capital and Liquidity Management Lead, VP",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Capital-and-Liquidity-Management-Lead--VP_R0427745"
+ },
+ "deutschebank:workday:R0431192-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Corporate Bank Senior Counsel - Vice President",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jacksonville-5201-Gate-Parkway/Cash-Management-Senior-Counsel---Vice-President_R0431192-1"
  },
  "deutschebank:workday:R0431776": {
   "bank": "deutschebank",
@@ -1248,6 +1286,16 @@
   "status": "rejected",
   "title": "Portfolio Senior Analyst, AVP",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Portfolio-Senior-Analyst--AVP_R0442120-2"
+ },
+ "deutschebank:workday:R0443320-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Corporate Bank Senior Counsel - Vice President",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Cash-Management-Senior-Counsel---Vice-President_R0443320-1"
  },
  "deutschebank:workday:R0444590": {
   "bank": "deutschebank",
@@ -1289,6 +1337,26 @@
   "title": "ICT – ICM Service Excellence Specialist, AS",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/ICT---ICM-Service-Excellence-Specialist--AS_R0447453"
  },
+ "deutschebank:workday:R0447852": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Business Control Testing Specialist, AVP",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/Business-Control-Testing-Specialist--AVP_R0447852"
+ },
+ "deutschebank:workday:R0447854": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Business Risk and Control Specialist, AVP",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B4-B5/Business-Risk-and-Control-Specialist--AVP_R0447854"
+ },
  "deutschebank:workday:R0448750": {
   "bank": "deutschebank",
   "detected_at": "2026-12-25T10:31:49+00:00",
@@ -1329,6 +1397,16 @@
   "title": "Risk Senior Specialist, AVP",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Knowledge-Pk-B1/Risk-Senior-Specialist--AVP_R0450671"
  },
+ "deutschebank:workday:R0450677": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Head of Global Corporate Coverage Belgium (f/m/x)",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brussels-Avenue-Marnix-13-15/Head-of-Global-Corporate-Coverage-Belgium--f-m-x-_R0450677"
+ },
  "deutschebank:workday:R0450713": {
   "bank": "deutschebank",
   "detected_at": "2026-12-25T10:31:49+00:00",
@@ -1338,6 +1416,16 @@
   "status": "rejected",
   "title": "Clearing and Settlement Analyst, AS",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Clearing-and-Settlement-Analyst--AS_R0450713"
+ },
+ "deutschebank:workday:R0451027-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Functional Implementation Agent (f/m/x)",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bucharest-6A-Dimitrie-Pompeiu-Blvd/Functional-Implementation-Agent--f-m-x-_R0451027-1"
  },
  "deutschebank:workday:R0451529-1": {
   "bank": "deutschebank",
@@ -1358,6 +1446,36 @@
   "status": "rejected",
   "title": "Junior Banker - Corporate Coverage Belgium",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brussels-Avenue-Marnix-13-15/Junior-Banker---Corporate-Coverage-Belgium_R0453272"
+ },
+ "deutschebank:workday:R0453541-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Payments Processing Analyst, NCT",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Payments-Processing-Analyst--NCT_R0453541-1"
+ },
+ "deutschebank:workday:R0453544-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Payments Processing Analyst, NCT",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Bangalore-Velankani-Tech-Park/Payments-Processing-Analyst--NCT_R0453544-1"
+ },
+ "deutschebank:workday:R0454000-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Xtrackers Product Specialist – ETF Process Automation and Agentic AI Preparation, AS",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/do-not-use-Mumbai-Nirlon-Know-Pk-B7/Xtrackers-Product-Specialist--Associate----ETF-Process-Automation-and-Agentic-AI-Preparation_R0454000-1"
  },
  "deutschebank:workday:R0454117-1": {
   "bank": "deutschebank",
@@ -1399,6 +1517,16 @@
   "title": "Senior Backend Engineer (f/m/x)",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bucharest-6A-Dimitrie-Pompeiu-Blvd/Senior-Backend-Engineer-Backend--f-m-x-_R0455809"
  },
+ "deutschebank:workday:R0455833-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Divisional Risk and Control Analyst (f/m/x)",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Madrid-Paseo-Castellana-18/Divisional-Risk-and-Control-Analyst--f-m-x-_R0455833-1"
+ },
  "deutschebank:workday:R0455921": {
   "bank": "deutschebank",
   "detected_at": "2026-12-25T10:31:49+00:00",
@@ -1409,6 +1537,16 @@
   "title": "GCC US - Industrials Coverage - D",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jacksonville-5201-Gate-Parkway/GCC-US---Industrials-Coverage---D_R0455921"
  },
+ "deutschebank:workday:R0456921-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Lead Regulatory Change Management AMRS - Vice President",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Jacksonville-5201-Gate-Parkway/Lead-Regulatory-Change-Management-AMRS---Vice-President_R0456921-1"
+ },
  "deutschebank:workday:R0457192-1": {
   "bank": "deutschebank",
   "detected_at": "2026-12-25T10:31:49+00:00",
@@ -1418,6 +1556,26 @@
   "status": "rejected",
   "title": "Senior AI & Low Code Engineer, AVP",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Madrid-Calle-Mendez-Alvaro-61/Senior-AI---Low-Code-Engineer--AVP_R0457192-1"
+ },
+ "deutschebank:workday:R0459193-1": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Investment Manager - Director (f/m/x)",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Investment-Manager---Director--f-m-x-_R0459193-1"
+ },
+ "deutschebank:workday:R0459682": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Contact Center Lead - Responsable Contact Center Deutsche Bank España (f/m/x)",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Barcelona-Edificio-Mitre/Contact-Center-Lead---Responsable-Contact-Center-Deutsche-Bank-Espaa--f-m-x-_R0459682"
  },
  "deutschebank:workday:R0461196": {
   "bank": "deutschebank",
@@ -1468,6 +1626,26 @@
   "status": "rejected",
   "title": "Regulatory Control Senior Advisor, AS",
   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Regulatory-Control-Senior-Advisor--AS_R0461298"
+ },
+ "deutschebank:workday:R0461434": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Brokerage Support Analyst, NCT",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Margarpatta/Brokerage-Support-Analyst--NCT_R0461434"
+ },
+ "deutschebank:workday:R0462036": {
+  "bank": "deutschebank",
+  "detected_at": "2026-12-27T23:56:59+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Branch Manager (f/m/x)",
+  "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/MALAGA-OP/Branch-Manager--f-m-x-_R0462036"
  },
  "hsbc:successfactors:1365925057": {
   "bank": "hsbc",
