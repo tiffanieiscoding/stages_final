@@ -780,6 +780,16 @@
   "title": "Stage - Contrôleur permanent - H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-controleur-permanent-h-f"
  },
+ "bnpparibas:groupe:stage-expert-immobilier": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors périmètre CIB",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage \" Expert immobilier\"",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-expert-immobilier"
+ },
  "bnpparibas:groupe:stage-finops-optimisation-des-ressources-cloud-h-f": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-17T20:40:22+00:00",
@@ -2300,6 +2310,23 @@
   "title": "Analyste risques financiers et suivi des portefeuilles d'investissement (F/H)",
   "url": "https://recrutement.bpce.fr/job/analyste-risques-financiers-et-suivi-des-portefeuilles-dinvestissement-f-h-2"
  },
+ "natixis:bpce:assistant-banquier-prive-h-f-2": {
+  "bank": "natixis",
+  "confirmed": false,
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "keywords": [
+   "Structured Finance",
+   "Investment Banking",
+   "Trade & Export Finance"
+  ],
+  "location": "Fontenay-sous-Bois Ile-de-France France",
+  "notified_at": "2026-12-28T17:47:56+00:00",
+  "source": "bpce",
+  "start": "non précisée, à vérifier",
+  "status": "notified",
+  "title": "Assistant banquier privé H/F",
+  "url": "https://recrutement.bpce.fr/job/assistant-banquier-prive-h-f-2"
+ },
  "natixis:bpce:assistant-charge-daffaires-h-f-stage-2": {
   "bank": "natixis",
   "detected_at": "2026-12-18T13:56:54+00:00",
@@ -3070,6 +3097,16 @@
   "title": "Chargé d'affaires Personnes Morales (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-personnes-morales-f-h-3"
  },
+ "natixis:bpce:charge-daffaires-personnes-morales-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'affaires Personnes Morales F/H",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-personnes-morales-f-h-4"
+ },
  "natixis:bpce:charge-daffaires-personnes-morales-f-h-le-puy-en-velay-cdi-3": {
   "bank": "natixis",
   "detected_at": "2026-12-19T14:13:22+00:00",
@@ -3179,6 +3216,16 @@
   "status": "rejected",
   "title": "Chargé d'Affaires Professionnels H/F - Seine-Saint-Denis (DR 93)",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-seine-saint-denis-dr-93"
+ },
+ "natixis:bpce:charge-daffaires-professionnels-h-f-seine-saint-denis-dr-93-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'Affaires Professionnels H/F - Seine-Saint-Denis (DR 93)",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-professionnels-h-f-seine-saint-denis-dr-93-2"
  },
  "natixis:bpce:charge-daffaires-professionnels-pole-sante-h-f-boulogne-92": {
   "bank": "natixis",
@@ -3359,6 +3406,16 @@
   "status": "rejected",
   "title": "Chargé de Clientèle Particulier (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particulier-f-h-3"
+ },
+ "natixis:bpce:charge-de-clientele-particulier-f-h-metz-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Particulier (F/H) - Metz",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-particulier-f-h-metz-2"
  },
  "natixis:bpce:charge-de-clientele-particuliers-f-h-2": {
   "bank": "natixis",
@@ -5810,6 +5867,16 @@
   "title": "Conseiller Commercial (H/F)",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-2"
  },
+ "natixis:bpce:conseiller-commercial-h-f-agence-gagny-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Agence Gagny 93",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-agence-gagny-93"
+ },
  "natixis:bpce:conseiller-commercial-h-f-agence-gagny-93-2": {
   "bank": "natixis",
   "detected_at": "2026-12-18T19:00:27+00:00",
@@ -5829,6 +5896,16 @@
   "status": "rejected",
   "title": "Conseiller Commercial H/F - Asnières Normandie 92",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-asnieres-normandie-92"
+ },
+ "natixis:bpce:conseiller-commercial-h-f-aulnay-centre-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Aulnay Centre 93",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-aulnay-centre-93"
  },
  "natixis:bpce:conseiller-commercial-h-f-aulnay-centre-93-2": {
   "bank": "natixis",
@@ -5949,6 +6026,16 @@
   "status": "rejected",
   "title": "Conseiller Commercial H/F - Secteur commercial Drancy 93",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-secteur-commercial-drancy-93"
+ },
+ "natixis:bpce:conseiller-commercial-h-f-secteur-commercial-montreuil-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Secteur commercial Montreuil (93)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-secteur-commercial-montreuil-93"
  },
  "natixis:bpce:conseiller-commercial-h-f-secteur-commercial-montreuil-93-2": {
   "bank": "natixis",
@@ -6219,6 +6306,16 @@
   "status": "rejected",
   "title": "Conseiller de Clientèle Particuliers ( F/H )",
   "url": "https://recrutement.bpce.fr/job/conseiller-de-clientele-particuliers-f-h-4"
+ },
+ "natixis:bpce:conseiller-de-clientele-particuliers-f-h-5": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller de Clientèle Particuliers F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-de-clientele-particuliers-f-h-5"
  },
  "natixis:bpce:conseiller-de-clientele-particuliers-f-h-6": {
   "bank": "natixis",
@@ -6610,6 +6707,16 @@
   "title": "Conseiller Financier H/F - Bagnolet (93)",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-bagnolet-93"
  },
+ "natixis:bpce:conseiller-financier-h-f-bondy-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Bondy (93)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-bondy-93"
+ },
  "natixis:bpce:conseiller-financier-h-f-bondy-93-2": {
   "bank": "natixis",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -6679,6 +6786,16 @@
   "status": "rejected",
   "title": "Conseiller Financier H/F - Joinville (94)",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-joinville-94"
+ },
+ "natixis:bpce:conseiller-financier-h-f-le-plessis-robinson-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Le Plessis-Robinson 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-le-plessis-robinson-92"
  },
  "natixis:bpce:conseiller-financier-h-f-le-plessis-robinson-92-2": {
   "bank": "natixis",
@@ -6860,6 +6977,16 @@
   "title": "Conseiller Financier H/F - Secteur commercial Champigny Mairie (94)",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-secteur-commercial-champigny-mairie-94"
  },
+ "natixis:bpce:conseiller-financier-h-f-secteur-commercial-montreuil-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Secteur commercial Montreuil (93)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-secteur-commercial-montreuil-93"
+ },
  "natixis:bpce:conseiller-financier-h-f-secteur-commercial-montreuil-93-2": {
   "bank": "natixis",
   "detected_at": "2026-12-18T13:56:54+00:00",
@@ -6869,6 +6996,16 @@
   "status": "rejected",
   "title": "Conseiller Financier H/F - Secteur commercial Montreuil (93)",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-secteur-commercial-montreuil-93-2"
+ },
+ "natixis:bpce:conseiller-financier-h-f-secteur-commercial-saint-denis-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Secteur commercial Saint-Denis (93)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-secteur-commercial-saint-denis-93"
  },
  "natixis:bpce:conseiller-financier-h-f-secteur-commercial-saint-denis-93-2": {
   "bank": "natixis",
@@ -7339,6 +7476,16 @@
   "status": "rejected",
   "title": "Développeur Commercial Professionnels - H/F",
   "url": "https://recrutement.bpce.fr/job/developpeur-commercial-professionnels-h-f-4"
+ },
+ "natixis:bpce:directeur-agence-banque-privee-f-h-strasbourg-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Directeur Agence Banque Privée (F/H) - Strasbourg",
+  "url": "https://recrutement.bpce.fr/job/directeur-agence-banque-privee-f-h-strasbourg-2"
  },
  "natixis:bpce:directeur-dagence-adjoint-h-f-2": {
   "bank": "natixis",
@@ -8089,6 +8236,16 @@
   "status": "rejected",
   "title": "Gestionnaire de clientèle H/F - CDD 6 MOIS - Boulogne sur Gesse",
   "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-h-f-cdd-6-mois-boulogne-sur-gesse"
+ },
+ "natixis:bpce:gestionnaire-de-clientele-particuliers-f-h-cdi-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Gestionnaire de Clientèle Particuliers F/H - CDI",
+  "url": "https://recrutement.bpce.fr/job/gestionnaire-de-clientele-particuliers-f-h-cdi-2"
  },
  "natixis:bpce:gestionnaire-de-clientele-particuliers-f-h-cdi-3": {
   "bank": "natixis",
@@ -9167,6 +9324,16 @@
   "title": "Stage - 6 mois - Assistant Secrétariat Général F/H",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-secretariat-general-f-h"
  },
+ "natixis:bpce:stage-6-mois-assistant-solutions-dinvestissement-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 02/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Assistant Solutions d'investissement F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-assistant-solutions-dinvestissement-f-h"
+ },
  "natixis:bpce:stage-6-mois-assistant-structureur-global-securities-financing-f-h": {
   "bank": "natixis",
   "detected_at": "2026-12-18T19:00:27+00:00",
@@ -9533,6 +9700,16 @@
   "status": "rejected",
   "title": "Stage - 6 mois - Développeur Quantitatif - F/H",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-developpeur-quantitatif-f-h"
+ },
+ "natixis:bpce:stage-6-mois-developpeur-web-front-et-back-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "métier exclu (developpeur)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Développeur web (Front et Back) F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-developpeur-web-front-et-back-f-h"
  },
  "natixis:bpce:stage-6-mois-digital-solutions-trade-finance-f-h": {
   "bank": "natixis",
@@ -10614,6 +10791,16 @@
   "title": "Post Trade App Support - IT (Information Technology) - Hong Kong",
   "url": "https://careers.societegenerale.com/en/job-offers/post-trade-app-support-1594-en"
  },
+ "societegenerale:portail:post-trade-application-support-26000N7U-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Post Trade Application Support - IT (Information Technology) - Hong Kong, Hong Kong",
+  "url": "https://careers.societegenerale.com/en/job-offers/post-trade-application-support-26000N7U-en"
+ },
  "societegenerale:portail:stage-assistant-banquier-prive-1984-fr": {
   "bank": "societegenerale",
   "detected_at": "2026-12-17T15:55:47+00:00",
@@ -10643,6 +10830,16 @@
   "status": "rejected",
   "title": "Structured Products Application Support Analyst - IT (Information Technology) - Hong Kong",
   "url": "https://careers.societegenerale.com/en/job-offers/structured-products-application-support-analyst-1897-en"
+ },
+ "societegenerale:portail:tech-lead-azure-data-lake-26000N6Z-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Tech lead– Azure & Data Lake - IT (Information Technology) - Hong Kong, Hong Kong",
+  "url": "https://careers.societegenerale.com/en/job-offers/tech-lead-azure-data-lake-26000N6Z-en"
  },
  "societegenerale:portail:trade-senior-sales-26000GAF-en": {
   "bank": "societegenerale",
@@ -10804,6 +11001,16 @@
   "title": "Senior Client Relationship Manager - Wholesale Client Coverage",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=347007"
  },
+ "ubs:brassring:347482": {
+  "bank": "ubs",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Market Conduct Surveillance Analyst",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=347482"
+ },
  "ubs:brassring:348282": {
   "bank": "ubs",
   "detected_at": "2026-12-18T13:56:54+00:00",
@@ -10874,6 +11081,26 @@
   "title": "2027 Off-Cycle Internship - Global Banking PFG - London",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=350205"
  },
+ "ubs:brassring:350741": {
+  "bank": "ubs",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Senior Client Lifecycle Specialist with German",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=350741"
+ },
+ "ubs:brassring:350822": {
+  "bank": "ubs",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Remote Client Service Advisor Affluent, Zürich (80-100%)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5050&PageType=JobDetails&jobid=350822&frmSiteId=5012"
+ },
  "ubs:brassring:351023": {
   "bank": "ubs",
   "detected_at": "2026-12-21T07:19:10+00:00",
@@ -10943,6 +11170,16 @@
   "status": "rejected",
   "title": "Business Analyst & Project Manager",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351825"
+ },
+ "ubs:brassring:351855": {
+  "bank": "ubs",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Relationship Manager WM Panama",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=351855"
  },
  "ubs:brassring:351985": {
   "bank": "ubs",
@@ -11043,6 +11280,16 @@
   "status": "rejected",
   "title": "Finance Analyst",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353295"
+ },
+ "ubs:brassring:353503": {
+  "bank": "ubs",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Cash Manager Aeschenvorstadt, 60%",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5050&PageType=JobDetails&jobid=353503&frmSiteId=5012"
  },
  "ubs:brassring:353571": {
   "bank": "ubs",
@@ -11483,5 +11730,15 @@
   "status": "rejected",
   "title": "Client Associate",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355911"
+ },
+ "ubs:brassring:355915": {
+  "bank": "ubs",
+  "detected_at": "2026-12-28T17:47:56+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, WM APAC Switzerland, China Team in Zurich",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355915"
  }
 }
