@@ -17,6 +17,13 @@
   ],
   "failures": 3
  },
+ "deutschebank": {
+  "errors": [
+   "workday : HTTP 429 sur db.wd3.myworkdayjobs.com",
+   "careers : aucune offre lue (page modifiée ?)"
+  ],
+  "failures": 1
+ },
  "santander": {
   "errors": [
    "workday : HTTP 429 sur santander.wd3.myworkdayjobs.com"

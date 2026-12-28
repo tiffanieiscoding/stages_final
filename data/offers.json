@@ -10434,6 +10434,16 @@
   "title": "Assistant Analyste Risque de Crédit Transverse - Risques - La Defense, Ile de France, France",
   "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-analyste-risque-de-credit-transverse-2204-fr"
  },
+ "societegenerale:portail:charge-de-la-gouvernance-executive-2041-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-28T06:23:06+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Chargé de la Gouvernance Exécutive - Autres - Puteaux, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/charge-de-la-gouvernance-executive-2041-fr"
+ },
  "societegenerale:portail:charge-modelisation-risque-de-credit-integration-des-criteres-esg-2206-fr": {
   "bank": "societegenerale",
   "detected_at": "2026-12-22T15:54:21+00:00",
