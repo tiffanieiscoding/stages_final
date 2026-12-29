@@ -7787,6 +7787,16 @@
   "title": "Directeur d'Agence (H/F) - Aurillac (15)",
   "url": "https://recrutement.bpce.fr/job/directeur-dagence-h-f-aurillac-15"
  },
+ "natixis:bpce:directeur-dagence-h-f-montreuil-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T23:35:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Directeur d'Agence (H/F) - Montreuil (93)",
+  "url": "https://recrutement.bpce.fr/job/directeur-dagence-h-f-montreuil-93"
+ },
  "natixis:bpce:directeur-dagence-h-f-val-de-marne-94": {
   "bank": "natixis",
   "detected_at": "2026-12-18T22:51:26+00:00",
@@ -8946,6 +8956,16 @@
   "status": "rejected",
   "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Nogent sur Marne (94)",
   "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-nogent-sur-marne-94"
+ },
+ "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-noisy-le-sec-93": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T23:35:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Noisy le Sec (93)",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-noisy-le-sec-93"
  },
  "natixis:bpce:second-dagence-resp-cl-patrimoniale-h-f-paris-75-ouest": {
   "bank": "natixis",
@@ -10681,6 +10701,16 @@
   "title": "Vice President, Operational Risk",
   "url": "https://recrutement.bpce.fr/job/vice-president-operational-risk-2"
  },
+ "societegenerale:portail:administrator-operatiuni-curente-agentia-hurmuzachi-26000OEV-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-29T23:35:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Administrator Operatiuni Curente - Agentia Hurmuzachi - Banking operations processing - Bucuresti, Romania",
+  "url": "https://careers.societegenerale.com/en/job-offers/administrator-operatiuni-curente-agentia-hurmuzachi-26000OEV-en"
+ },
  "societegenerale:portail:analist-business-dwh-trib-performanta-si-conformitate-26000LMA-en": {
   "bank": "societegenerale",
   "detected_at": "2026-12-22T15:54:21+00:00",
@@ -10800,6 +10830,16 @@
   "status": "rejected",
   "title": "Data Warehouse Dev Engineer - IT (Information Technology) - Beijing, China",
   "url": "https://careers.societegenerale.com/en/job-offers/data-warehouse-dev-engineer-2304-en"
+ },
+ "societegenerale:portail:director-capital-consulting-prime-services-26000NX3-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-29T23:35:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Director - Capital Consulting Prime Services - Corporate & Investment banking - London, United Kingdom",
+  "url": "https://careers.societegenerale.com/en/job-offers/director-capital-consulting-prime-services-26000NX3-en"
  },
  "societegenerale:portail:distinguished-technical-lead-first-program-26000N9C-en": {
   "bank": "societegenerale",
