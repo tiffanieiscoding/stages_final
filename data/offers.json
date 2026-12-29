@@ -2357,6 +2357,16 @@
   "title": "Assistant de Clientèle (H/F)",
   "url": "https://recrutement.bpce.fr/job/assistant-de-clientele-h-f-2"
  },
+ "natixis:bpce:assistant-de-clientele-h-f-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Assistant de Clientèle (H/F)",
+  "url": "https://recrutement.bpce.fr/job/assistant-de-clientele-h-f-3"
+ },
  "natixis:bpce:assistant-responsable-transformation-stage-6-mois": {
   "bank": "natixis",
   "detected_at": "2026-12-19T02:12:14+00:00",
@@ -6577,6 +6587,26 @@
   "title": "Conseiller-e de Clientèle Premium - F/H",
   "url": "https://recrutement.bpce.fr/job/conseiller-e-de-clientele-premium-f-h-4"
  },
+ "natixis:bpce:conseiller-en-gestion-de-patrimoine-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller en Gestion de Patrimoine (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-en-gestion-de-patrimoine-f-h-2"
+ },
+ "natixis:bpce:conseiller-en-gestion-de-patrimoine-f-h-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller en Gestion de Patrimoine (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-en-gestion-de-patrimoine-f-h-3"
+ },
  "natixis:bpce:conseiller-en-immobilier-de-placement-h-f-dijon-2": {
   "bank": "natixis",
   "detected_at": "2026-12-17T15:55:47+00:00",
@@ -9992,6 +10022,16 @@
   "title": "Stage - 6 mois - Juriste Immobilier (F/H) - Charenton",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-juriste-immobilier-f-h-charenton"
  },
+ "natixis:bpce:stage-6-mois-market-and-counterparty-risk-static-data-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027, 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - 6 mois - Market and Counterparty Risk Static Data F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-market-and-counterparty-risk-static-data-f-h"
+ },
  "natixis:bpce:stage-6-mois-optimisation-des-controles-depositaire-titrisation-f-h": {
   "bank": "natixis",
   "detected_at": "2026-12-17T15:55:47+00:00",
@@ -10296,6 +10336,16 @@
   "status": "rejected",
   "title": "STAGE - Assistant conseiller clientèle F/H",
   "url": "https://recrutement.bpce.fr/job/stage-assistant-conseiller-clientele-f-h-4"
+ },
+ "natixis:bpce:stage-assistante-qualite-et-amelioration-continue-h-f-paris-75": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors périmètre CIB",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage – Assistant(e) Qualité et Amélioration Continue H/F - Paris 75",
+  "url": "https://recrutement.bpce.fr/job/stage-assistante-qualite-et-amelioration-continue-h-f-paris-75"
  },
  "natixis:bpce:stage-business-analyst-f-h-paris-2": {
   "bank": "natixis",
@@ -10730,6 +10780,16 @@
   "status": "rejected",
   "title": "Custody & Issuer Services Employee - Banking operations processing - Milano, Lombardia, Italy",
   "url": "https://careers.societegenerale.com/en/job-offers/custody-issuer-services-employee-26000OE8-en"
+ },
+ "societegenerale:portail:data-quality-manager-1942-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Data Quality Manager - Banque de financement et d'investissement - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/data-quality-manager-1942-fr"
  },
  "societegenerale:portail:data-warehouse-dev-engineer-2304-en": {
   "bank": "societegenerale",
@@ -11291,6 +11351,16 @@
   "title": "Financial and Regulatory Reporting Specialist",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352317"
  },
+ "ubs:brassring:352530": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Relationship Manager WM Turkiye",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352530"
+ },
  "ubs:brassring:352629": {
   "bank": "ubs",
   "detected_at": "2026-12-21T17:56:31+00:00",
@@ -11370,6 +11440,16 @@
   "status": "rejected",
   "title": "Finance Analyst",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353295"
+ },
+ "ubs:brassring:353396": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Senior Trust Officer",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353396"
  },
  "ubs:brassring:353503": {
   "bank": "ubs",
@@ -11650,6 +11730,16 @@
   "status": "rejected",
   "title": "2027 Internship – Group Internal Consulting – Zurich",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355248"
+ },
+ "ubs:brassring:355251": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T17:59:29+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "CA Intern",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355251"
  },
  "ubs:brassring:355420": {
   "bank": "ubs",
