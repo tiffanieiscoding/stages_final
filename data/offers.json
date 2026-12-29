@@ -2937,6 +2937,16 @@
   "title": "Chargé d'Affaires Entreprises (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-entreprises-f-h-5"
  },
+ "natixis:bpce:charge-daffaires-entreprises-f-h-6": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "CHARGE D'AFFAIRES ENTREPRISES (F/H)",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-entreprises-f-h-6"
+ },
  "natixis:bpce:charge-daffaires-entreprises-f-h-btp-banque-2": {
   "bank": "natixis",
   "detected_at": "2026-12-19T02:12:14+00:00",
@@ -4226,6 +4236,16 @@
   "status": "rejected",
   "title": "Chef de Projets recrutement et marque employeur - CDD 6/8 mois (F/H)",
   "url": "https://recrutement.bpce.fr/job/chef-de-projets-recrutement-et-marque-employeur-cdd-6-8-mois-f-h"
+ },
+ "natixis:bpce:chef-de-projets-recrutement-et-marque-employeur-cdd-6-8-mois-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chef de Projets recrutement et marque employeur - CDD 6/8 mois (F/H)",
+  "url": "https://recrutement.bpce.fr/job/chef-de-projets-recrutement-et-marque-employeur-cdd-6-8-mois-f-h-2"
  },
  "natixis:bpce:chef-de-projets-risques-esg-senior-f-h-2": {
   "bank": "natixis",
@@ -7217,6 +7237,16 @@
   "title": "Conseiller Particulier (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-particulier-f-h-5"
  },
+ "natixis:bpce:conseiller-particulier-f-h-6": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Particulier (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-particulier-f-h-6"
+ },
  "natixis:bpce:conseiller-particulier-f-h-7": {
   "bank": "natixis",
   "detected_at": "2026-12-19T02:12:14+00:00",
@@ -7387,6 +7417,16 @@
   "title": "Conseiller Professionnel Junior (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-professionnel-junior-f-h-2"
  },
+ "natixis:bpce:conseiller-specialise-en-credit-f-h-lons-le-saunier-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "CONSEILLER SPECIALISE EN CREDIT (F/H) - LONS LE SAUNIER",
+  "url": "https://recrutement.bpce.fr/job/conseiller-specialise-en-credit-f-h-lons-le-saunier-2"
+ },
  "natixis:bpce:conseillere-clientele-prive-f-h-2": {
   "bank": "natixis",
   "detected_at": "2026-12-23T17:17:39+00:00",
@@ -7406,6 +7446,26 @@
   "status": "rejected",
   "title": "Conseiller(ère) Financier(ère) - Secteur 75 Ouest",
   "url": "https://recrutement.bpce.fr/job/conseillerere-financierere-secteur-75-ouest"
+ },
+ "natixis:bpce:conseillers-clientele-professionnels-f-h-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseillers Clientèle Professionnels (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseillers-clientele-professionnels-f-h-2"
+ },
+ "natixis:bpce:conseillers-clientele-professionnels-f-h-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseillers Clientèle Professionnels (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseillers-clientele-professionnels-f-h-3"
  },
  "natixis:bpce:conseillers-clientele-professionnels-f-h-4": {
   "bank": "natixis",
@@ -11071,6 +11131,16 @@
   "title": "FX Product Controller",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349499"
  },
+ "ubs:brassring:349500": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "FX Product Controller",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349500"
+ },
  "ubs:brassring:350205": {
   "bank": "ubs",
   "detected_at": "2026-12-23T09:57:12+00:00",
@@ -11090,6 +11160,16 @@
   "status": "rejected",
   "title": "Senior Client Lifecycle Specialist with German",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=350741"
+ },
+ "ubs:brassring:350786": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Java Lead Engineer",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=350786"
  },
  "ubs:brassring:350822": {
   "bank": "ubs",
@@ -11270,6 +11350,16 @@
   "status": "rejected",
   "title": "Insurance & Capital markets lead analyst",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353052"
+ },
+ "ubs:brassring:353118": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Java/SQL Engineer",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353118"
  },
  "ubs:brassring:353295": {
   "bank": "ubs",
@@ -11471,6 +11561,16 @@
   "title": "Head Governmental and Regulatory Affairs China",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=354811"
  },
+ "ubs:brassring:354831": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "CA Inetrn",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=354831"
+ },
  "ubs:brassring:354836": {
   "bank": "ubs",
   "detected_at": "2026-12-23T17:17:39+00:00",
@@ -11530,6 +11630,16 @@
   "status": "rejected",
   "title": "Corporate Secretary and Domiciliation Intern",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355099"
+ },
+ "ubs:brassring:355155": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T09:31:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Company Driver",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355155"
  },
  "ubs:brassring:355248": {
   "bank": "ubs",
