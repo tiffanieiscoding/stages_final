@@ -11621,6 +11621,16 @@
   "title": "Business Development Specialist / Client Associate",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355524"
  },
+ "ubs:brassring:355532": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T01:52:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Associate",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355532"
+ },
  "ubs:brassring:355576": {
   "bank": "ubs",
   "detected_at": "2026-12-17T15:55:47+00:00",
@@ -11700,6 +11710,26 @@
   "status": "rejected",
   "title": "Product Manager, Sales Pod, Pension Solutions",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355809"
+ },
+ "ubs:brassring:355902": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T01:52:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Administrative Manager",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355902"
+ },
+ "ubs:brassring:355903": {
+  "bank": "ubs",
+  "detected_at": "2026-12-29T01:52:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Team Business Manager",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355903"
  },
  "ubs:brassring:355907": {
   "bank": "ubs",
