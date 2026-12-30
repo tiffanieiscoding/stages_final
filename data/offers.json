@@ -547,6 +547,16 @@
   "title": "Stage - Assistant Chef De Projet Digital H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-chef-de-projet-digital-h-f"
  },
+ "bnpparibas:groupe:stage-assistant-e-chief-data-officer-h-f-1": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage – Assistant(e) Chief Data Officer – H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-e-chief-data-officer-h-f-1"
+ },
  "bnpparibas:groupe:stage-assistant-projet-diversite-inclusion-care-h-f": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -2407,6 +2417,16 @@
   "title": "Auditeur Data (F/H) - Orvault (44)",
   "url": "https://recrutement.bpce.fr/job/auditeur-data-f-h-orvault-44"
  },
+ "natixis:bpce:auditeur-f-h-orleans-45": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Auditeur F/H - Orléans (45)",
+  "url": "https://recrutement.bpce.fr/job/auditeur-f-h-orleans-45"
+ },
  "natixis:bpce:auditeur-interne-cib-f-h-cdd-de-6-mois": {
   "bank": "natixis",
   "detected_at": "2026-12-19T18:28:57+00:00",
@@ -2836,6 +2856,16 @@
   "status": "rejected",
   "title": "CHARGE CLIENTELE PARTICULIERS F/H - AIGURANDE (36)",
   "url": "https://recrutement.bpce.fr/job/charge-clientele-particuliers-f-h-aigurande-36"
+ },
+ "natixis:bpce:charge-clientele-particuliers-f-h-onzain-41": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "CHARGE CLIENTELE PARTICULIERS F/H - ONZAIN (41)",
+  "url": "https://recrutement.bpce.fr/job/charge-clientele-particuliers-f-h-onzain-41"
  },
  "natixis:bpce:charge-clientele-professionnels-f-h-nogent-le-rotrou-28": {
   "bank": "natixis",
@@ -4187,6 +4217,16 @@
   "title": "Chargé de Prestations client H/F",
   "url": "https://recrutement.bpce.fr/job/charge-de-prestations-client-h-f-2"
  },
+ "natixis:bpce:charge-de-prestations-client-h-f-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Prestations client H/F",
+  "url": "https://recrutement.bpce.fr/job/charge-de-prestations-client-h-f-3"
+ },
  "natixis:bpce:charge-detude-actuarielle-f-h-cdd-6-mois": {
   "bank": "natixis",
   "detected_at": "2026-12-19T02:12:14+00:00",
@@ -4676,6 +4716,16 @@
   "status": "rejected",
   "title": "Conseiller clientèle en ligne (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-clientele-en-ligne-f-h-3"
+ },
+ "natixis:bpce:conseiller-clientele-en-ligne-f-h-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller clientèle en ligne (F/H)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-clientele-en-ligne-f-h-4"
  },
  "natixis:bpce:conseiller-clientele-en-ligne-f-h-5": {
   "bank": "natixis",
@@ -5926,6 +5976,26 @@
   "status": "rejected",
   "title": "CONSEILLER COMMERCIAL (F/H) - LA CHATRE (36)",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-f-h-la-chatre-36"
+ },
+ "natixis:bpce:conseiller-commercial-f-h-la-chatre-36-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "CONSEILLER COMMERCIAL (F/H) - LA CHATRE (36)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-f-h-la-chatre-36-2"
+ },
+ "natixis:bpce:conseiller-commercial-f-h-la-chatre-36-3": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "CONSEILLER COMMERCIAL (F/H) - LA CHATRE (36)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-f-h-la-chatre-36-3"
  },
  "natixis:bpce:conseiller-commercial-h-f-2": {
   "bank": "natixis",
@@ -9841,6 +9911,16 @@
   "title": "Stage - 6 mois - Data Scientist - F/H",
   "url": "https://recrutement.bpce.fr/job/stage-6-mois-data-scientist-f-h"
  },
+ "natixis:bpce:stage-6-mois-developpement-dune-plateforme-dindexation-hybride-pour-lia-f-h": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027, 03/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage – 6 mois – Développement d’une plateforme d’indexation hybride pour l’IA F/H",
+  "url": "https://recrutement.bpce.fr/job/stage-6-mois-developpement-dune-plateforme-dindexation-hybride-pour-lia-f-h"
+ },
  "natixis:bpce:stage-6-mois-developpeur-doutils-econometriques-python-ia-agentique-f-h": {
   "bank": "natixis",
   "detected_at": "2026-12-19T18:28:57+00:00",
@@ -10266,6 +10346,16 @@
   "status": "rejected",
   "title": "Stage - Analyste Investissement (F/H) - OTOKTONE 3i",
   "url": "https://recrutement.bpce.fr/job/stage-analyste-investissement-f-h-otoktone-3i"
+ },
+ "natixis:bpce:stage-analyste-risques-surveillance-credits-h-f-paris-13": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Stage - Analyste Risques Surveillance Crédits H/F - Paris 13",
+  "url": "https://recrutement.bpce.fr/job/stage-analyste-risques-surveillance-credits-h-f-paris-13"
  },
  "natixis:bpce:stage-analyste-risques-transverses-f-h-2": {
   "bank": "natixis",
@@ -12320,5 +12410,15 @@
   "status": "rejected",
   "title": "Client Advisor, WM APAC CH, South East Asia&Japan (in Zurich/ Geneva)",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356025"
+ },
+ "ubs:brassring:356045": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T23:38:47+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "2027 Internship - Forward Deployed AI Engineer - Zurich",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=356045"
  }
 }
