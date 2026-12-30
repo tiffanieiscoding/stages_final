@@ -11381,6 +11381,16 @@
   "title": "2027 Internship Ultra High Net Worth (UHNW) - 6 months",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=352029"
  },
+ "ubs:brassring:352244": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T06:17:57+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Corporate Loans Specialist (APAC Shift)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=352244"
+ },
  "ubs:brassring:352317": {
   "bank": "ubs",
   "detected_at": "2026-12-23T09:57:12+00:00",
