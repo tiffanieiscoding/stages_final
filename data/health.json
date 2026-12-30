@@ -23,11 +23,5 @@
    "careers : aucune offre lue (page modifiée ?)"
   ],
   "failures": 3
- },
- "santander": {
-  "errors": [
-   "workday : HTTP 429 sur santander.wd3.myworkdayjobs.com"
-  ],
-  "failures": 3
  }
 }

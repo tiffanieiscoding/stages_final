@@ -754,6 +754,16 @@
   "title": "Stage - Chef de projet Servicing - H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-chef-de-projet-servicing-h-f"
  },
+ "bnpparibas:groupe:stage-coach-en-intelligence-artificielle-h-f": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "STAGE - COACH EN INTELLIGENCE ARTIFICIELLE - H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-coach-en-intelligence-artificielle-h-f"
+ },
  "bnpparibas:groupe:stage-consultant-sectoriel-industrials-aerospace-defence-h-f": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -809,6 +819,16 @@
   "status": "rejected",
   "title": "Stage – IA conversationnelle & Transformation digitale -H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-ia-conversationnelle-transformation-digitale-h-f"
+ },
+ "bnpparibas:groupe:stage-ingenieur-patrimonial-h-f-1": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage - Ingénieur Patrimonial - H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-ingenieur-patrimonial-h-f-1"
  },
  "bnpparibas:groupe:stage-operational-permanent-control-finance-h-f": {
   "bank": "bnpparibas",
@@ -3127,6 +3147,16 @@
   "title": "Chargé d'affaires Personnes Morales F/H",
   "url": "https://recrutement.bpce.fr/job/charge-daffaires-personnes-morales-f-h-4"
  },
+ "natixis:bpce:charge-daffaires-personnes-morales-f-h-5": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé d'affaires Personnes Morales (F/H)",
+  "url": "https://recrutement.bpce.fr/job/charge-daffaires-personnes-morales-f-h-5"
+ },
  "natixis:bpce:charge-daffaires-personnes-morales-f-h-le-puy-en-velay-cdi-3": {
   "bank": "natixis",
   "detected_at": "2026-12-19T14:13:22+00:00",
@@ -4056,6 +4086,16 @@
   "status": "rejected",
   "title": "Chargé de Clientèle Professionnelle (F/H)",
   "url": "https://recrutement.bpce.fr/job/charge-de-clientele-professionnelle-f-h-4"
+ },
+ "natixis:bpce:charge-de-clientele-professionnelle-f-h-nancy-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Chargé de Clientèle Professionnelle (F/H) - Nancy",
+  "url": "https://recrutement.bpce.fr/job/charge-de-clientele-professionnelle-f-h-nancy-2"
  },
  "natixis:bpce:charge-de-clientele-professionnelle-h-f-2": {
   "bank": "natixis",
@@ -7797,6 +7837,16 @@
   "title": "Directeur d'Agence (H/F) - Montreuil (93)",
   "url": "https://recrutement.bpce.fr/job/directeur-dagence-h-f-montreuil-93"
  },
+ "natixis:bpce:directeur-dagence-h-f-quartier-latin-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Directeur d'Agence H/F - Quartier Latin",
+  "url": "https://recrutement.bpce.fr/job/directeur-dagence-h-f-quartier-latin-2"
+ },
  "natixis:bpce:directeur-dagence-h-f-val-de-marne-94": {
   "bank": "natixis",
   "detected_at": "2026-12-18T22:51:26+00:00",
@@ -10701,6 +10751,156 @@
   "title": "Vice President, Operational Risk",
   "url": "https://recrutement.bpce.fr/job/vice-president-operational-risk-2"
  },
+ "santander:workday:Req1575797": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Banco de Talentos | Especialista Negócios Coml Financeira | Brasil",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Evergreen/Banco-de-Talentos---Especialista-Negcios-Coml-Financeira---Brasil_Req1575797"
+ },
+ "santander:workday:Req1599527": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Espec Santander II 8h |  Exclusivo para Pessoas com Deficiência (PcD)",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/BLUMENAU/Espec-Santander-II-8h_Req1599527"
+ },
+ "santander:workday:Req1610525-5": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "workday",
+  "status": "rejected",
+  "title": "CIB Sales-EAF Associate III",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Sucursal-Paris/CIB-Sales-EAF-Associate-III_Req1610525-5"
+ },
+ "santander:workday:Req1623014": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Santander Commercial Banking Talent Program",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Santander-Commercial-Banking-Talent-Program_Req1623014"
+ },
+ "santander:workday:Req1629570": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Espec Patri Consorcio",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/RIO-DE-JANEIRO/Espec-Patri-Consorcio_Req1629570"
+ },
+ "santander:workday:Req1632579": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "📣 Oportunidad laboral: Ejecutivo/a Comercial Consumer Verano | Calama | Plazo Fijo | Presencial",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANTIAGO/XMLNAME----Oportunidad-laboral--Ejecutivo-a-Comercial-Consumer-Verano---Calama---Plazo-Fijo---Presencial_Req1632579"
+ },
+ "santander:workday:Req1634432": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "EJECUTIVO/A SELECT REGION METROPOLITANA",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANTIAGO/EJECUTIVO-A-SELECT-REGION-METROPOLITANA_Req1634432"
+ },
+ "santander:workday:Req1634725": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Espec Patri Seguros",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/NATAL/Espec-Patri-Seguros_Req1634725"
+ },
+ "santander:workday:Req1636197-1": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Responsable de Cuentas para Planes de Pensiones de Empleo Santander Seguros",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Madrid/Director-a-de-Cuentas-para-Planes-de-Pensiones-de-Empleo--Santander-Seguros_Req1636197-1"
+ },
+ "santander:workday:Req1640607": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "BRA Espec Coml Prod Financ SANB - BELÉM",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANB-BELEM---MATRIZ/BRA-Espec-Coml-Prod-Financ-SANB---BELM_Req1640607"
+ },
+ "santander:workday:Req1641327": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Part Time Teller, Montague St, Brooklyn, NY",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Brooklyn/Part-Time-Teller--Montague-St--Brooklyn--NY_Req1641327"
+ },
+ "santander:workday:Req1642670": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Part Time Teller, Staten Island Mall Branch, Staten Island, NY",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Staten-Island/Part-Time-Teller--Staten-Island-Mall-Branch--Staten-Island--NY_Req1642670"
+ },
+ "santander:workday:Req1643894": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Espec Coml Prod Financ SANB | Exclusivo para Pessoas com Deficiência (PcD)",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/SANB-CAMPO-GRANDE---MATRIZ/Espec-Coml-Prod-Financ-SANB---Exclusivo-para-Pessoas-com-Deficincia--PcD-_Req1643894"
+ },
+ "santander:workday:Req1643904": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Oportunidad laboral: EJECUTIVO/A BANCA TRANSACCIONAL SENIOR | Antofagasta",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/ANTOFAGASTA/Oportunidad-laboral--EJECUTIVO-A-BANCA-TRANSACCIONAL-SENIOR---Antofagasta_Req1643904"
+ },
+ "santander:workday:Req1644100": {
+  "bank": "santander",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "workday",
+  "status": "rejected",
+  "title": "Espec Clientes B1 High",
+  "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/CASTANHAL/Espec-Clientes-B1-High_Req1644100"
+ },
  "societegenerale:portail:administrator-operatiuni-curente-agentia-hurmuzachi-26000OEV-en": {
   "bank": "societegenerale",
   "detected_at": "2026-12-29T23:35:10+00:00",
@@ -10750,6 +10950,16 @@
   "status": "rejected",
   "title": "Assistant Analyste Risque de Crédit Transverse - Risques - La Defense, Ile de France, France",
   "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-analyste-risque-de-credit-transverse-2204-fr"
+ },
+ "societegenerale:portail:assistant-gerant-dactifs-26000KMA-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors périmètre CIB",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Assistant gérant d'actifs - Gestion d'actifs - Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-gerant-dactifs-26000KMA-fr"
  },
  "societegenerale:portail:charge-de-la-gouvernance-executive-2041-fr": {
   "bank": "societegenerale",
@@ -11011,6 +11221,16 @@
   "title": "Trade Senior Sales - Corporate & Investment banking - Brussels, Belgium",
   "url": "https://careers.societegenerale.com/en/job-offers/trade-senior-sales-26000GAF-en"
  },
+ "societegenerale:portail:trainee-12-months-contract-advisory-financing-group-26000KCC-en": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Trainee – 12 months’ contract – Advisory & Financing Group - Corporate & Investment banking - Singapore, Singapore",
+  "url": "https://careers.societegenerale.com/en/job-offers/trainee-12-months-contract-advisory-financing-group-26000KCC-en"
+ },
  "societegenerale:portail:trainee-1993-en": {
   "bank": "societegenerale",
   "detected_at": "2026-12-18T13:56:54+00:00",
@@ -11240,6 +11460,26 @@
   "status": "rejected",
   "title": "FX Product Controller",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349500"
+ },
+ "ubs:brassring:349812": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Privatkundenberater/in Retail Sarnen, 80-100%",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5050&PageType=JobDetails&jobid=349812&frmSiteId=5012"
+ },
+ "ubs:brassring:349977": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Registered Client Service Associate",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=349977"
  },
  "ubs:brassring:350205": {
   "bank": "ubs",
@@ -12020,5 +12260,65 @@
   "status": "rejected",
   "title": "Client Advisor, WM APAC Switzerland, China Team in Zurich",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355915"
+ },
+ "ubs:brassring:356007": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Associate",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356007"
+ },
+ "ubs:brassring:356018": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, GWM Hong Kong",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356018"
+ },
+ "ubs:brassring:356021": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, WM APAC Switzerland, China Team in Zurich",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356021"
+ },
+ "ubs:brassring:356023": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, WM APAC Switzerland, Taiwan Team in Zurich",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356023"
+ },
+ "ubs:brassring:356024": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, WM APAC Switzerland, Team UHNWI",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356024"
+ },
+ "ubs:brassring:356025": {
+  "bank": "ubs",
+  "detected_at": "2026-12-30T14:34:48+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor, WM APAC CH, South East Asia&Japan (in Zurich/ Geneva)",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356025"
  }
 }
