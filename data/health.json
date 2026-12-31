@@ -28,6 +28,6 @@
   "errors": [
    "workday : HTTP 429 sur santander.wd3.myworkdayjobs.com"
   ],
-  "failures": 1
+  "failures": 2
  }
 }

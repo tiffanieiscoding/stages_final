@@ -12420,5 +12420,15 @@
   "status": "rejected",
   "title": "2027 Internship - Forward Deployed AI Engineer - Zurich",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=356045"
+ },
+ "ubs:brassring:356051": {
+  "bank": "ubs",
+  "detected_at": "2026-12-31T02:40:51+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Advisor",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356051"
  }
 }
