@@ -457,6 +457,16 @@
   "title": "Stage - Analyste M&A H/F",
   "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-m-a-h-f"
  },
+ "bnpparibas:groupe:stage-analyste-official-institutions-coverage-fic-h-f-1": {
+  "bank": "bnpparibas",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "début 01/2027",
+  "source": "groupe",
+  "status": "rejected",
+  "title": "Stage – Analyste Official Institutions Coverage FIC - H/F",
+  "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-official-institutions-coverage-fic-h-f-1"
+ },
  "bnpparibas:groupe:stage-analyste-private-equity-h-f": {
   "bank": "bnpparibas",
   "detected_at": "2026-12-22T15:54:21+00:00",
@@ -2416,6 +2426,16 @@
   "status": "rejected",
   "title": "Assistant de Clientèle (H/F)",
   "url": "https://recrutement.bpce.fr/job/assistant-de-clientele-h-f-3"
+ },
+ "natixis:bpce:assistant-de-clientele-h-f-4": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Assistant de Clientèle (H/F)",
+  "url": "https://recrutement.bpce.fr/job/assistant-de-clientele-h-f-4"
  },
  "natixis:bpce:assistant-responsable-transformation-stage-6-mois": {
   "bank": "natixis",
@@ -6177,6 +6197,16 @@
   "title": "Conseiller Commercial H/F - Aulnay Centre 93",
   "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-aulnay-centre-93-2"
  },
+ "natixis:bpce:conseiller-commercial-h-f-bagneux-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Commercial H/F - Bagneux 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-commercial-h-f-bagneux-92"
+ },
  "natixis:bpce:conseiller-commercial-h-f-chelles-77": {
   "bank": "natixis",
   "detected_at": "2026-12-22T21:28:18+00:00",
@@ -6987,6 +7017,16 @@
   "title": "Conseiller Financier H/F - Bagnolet (93)",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-bagnolet-93"
  },
+ "natixis:bpce:conseiller-financier-h-f-bois-colombes-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Bois Colombes 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-bois-colombes-92"
+ },
  "natixis:bpce:conseiller-financier-h-f-bondy-93": {
   "bank": "natixis",
   "detected_at": "2026-12-28T17:47:56+00:00",
@@ -7037,6 +7077,16 @@
   "title": "Conseiller Financier H/F - Domont 95",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-domont-95"
  },
+ "natixis:bpce:conseiller-financier-h-f-fontenay-aux-roses-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Fontenay aux roses 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-fontenay-aux-roses-92"
+ },
  "natixis:bpce:conseiller-financier-h-f-fontenay-sous-bois-94": {
   "bank": "natixis",
   "detected_at": "2026-12-18T00:37:43+00:00",
@@ -7056,6 +7106,16 @@
   "status": "rejected",
   "title": "Conseiller Financier H/F - Garches 92",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-garches-92"
+ },
+ "natixis:bpce:conseiller-financier-h-f-garches-92-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Garches 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-garches-92-2"
  },
  "natixis:bpce:conseiller-financier-h-f-joinville-94": {
   "bank": "natixis",
@@ -7127,6 +7187,16 @@
   "title": "Conseiller Financier H/F - Longjumeau 91",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-longjumeau-91"
  },
+ "natixis:bpce:conseiller-financier-h-f-montrouge-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Montrouge 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-montrouge-92"
+ },
  "natixis:bpce:conseiller-financier-h-f-montrouge-92-2": {
   "bank": "natixis",
   "detected_at": "2026-12-17T01:32:22+00:00",
@@ -7136,6 +7206,26 @@
   "status": "rejected",
   "title": "Conseiller Financier H/F - Montrouge 92",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-montrouge-92-2"
+ },
+ "natixis:bpce:conseiller-financier-h-f-nanterre-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Nanterre 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-nanterre-92"
+ },
+ "natixis:bpce:conseiller-financier-h-f-puteaux-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Puteaux 92",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-puteaux-92"
  },
  "natixis:bpce:conseiller-financier-h-f-sainte-genevieve-gare-91-2": {
   "bank": "natixis",
@@ -7166,6 +7256,26 @@
   "status": "rejected",
   "title": "Conseiller Financier H/F - Sceaux Houdan",
   "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-sceaux-houdan-2"
+ },
+ "natixis:bpce:conseiller-financier-h-f-sceaux-houdan-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Sceaux Houdan (92)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-sceaux-houdan-92"
+ },
+ "natixis:bpce:conseiller-financier-h-f-sceaux-houdan-92-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Financier H/F - Sceaux Houdan (92)",
+  "url": "https://recrutement.bpce.fr/job/conseiller-financier-h-f-sceaux-houdan-92-2"
  },
  "natixis:bpce:conseiller-financier-h-f-secteur-75": {
   "bank": "natixis",
@@ -7706,6 +7816,16 @@
   "status": "rejected",
   "title": "Conseiller(ère) Financier(ère) - Secteur 75 Ouest",
   "url": "https://recrutement.bpce.fr/job/conseillerere-financierere-secteur-75-ouest"
+ },
+ "natixis:bpce:conseillerere-financierere-secteur-75-ouest-2": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller(ère) Financier(ère) - Secteur 75 Ouest",
+  "url": "https://recrutement.bpce.fr/job/conseillerere-financierere-secteur-75-ouest-2"
  },
  "natixis:bpce:conseillers-clientele-professionnels-f-h-2": {
   "bank": "natixis",
@@ -9256,6 +9376,16 @@
   "status": "rejected",
   "title": "Second d'Agence - Resp. Cl. Patrimoniale H/F - Vincennes (94)",
   "url": "https://recrutement.bpce.fr/job/second-dagence-resp-cl-patrimoniale-h-f-vincennes-94"
+ },
+ "natixis:bpce:second-dagence-responsable-de-clientele-patrimoniale-h-f-neuilly-sur-seine-92": {
+  "bank": "natixis",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "contrat exclu (VIE/CDI/CDD)",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Second d'Agence - Responsable de Clientèle Patrimoniale H/F - Neuilly Sur Seine 92",
+  "url": "https://recrutement.bpce.fr/job/second-dagence-responsable-de-clientele-patrimoniale-h-f-neuilly-sur-seine-92"
  },
  "natixis:bpce:second-dagence-responsable-de-clientele-patrimoniale-h-f-rueil-centre-92": {
   "bank": "natixis",
@@ -11171,6 +11301,16 @@
   "title": "Assistant gérant d'actifs - Gestion d'actifs - Ile de France, France",
   "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-gerant-dactifs-26000KMA-fr"
  },
+ "societegenerale:portail:assistant-strategie-pilotage-gtb-europe-2225-fr": {
+  "bank": "societegenerale",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "portail",
+  "status": "rejected",
+  "title": "Assistant Stratégie & Pilotage GTB Europe - Banque de financement et d'investissement - La Defense, Ile de France, France",
+  "url": "https://careers.societegenerale.com/offres-d-emploi/assistant-strategie-pilotage-gtb-europe-2225-fr"
+ },
  "societegenerale:portail:charge-de-la-gouvernance-executive-2041-fr": {
   "bank": "societegenerale",
   "detected_at": "2026-12-28T06:23:06+00:00",
@@ -12411,6 +12551,16 @@
   "title": "CA - Intern",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355732"
  },
+ "ubs:brassring:355773": {
+  "bank": "ubs",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Intern",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355773"
+ },
  "ubs:brassring:355777": {
   "bank": "ubs",
   "detected_at": "2026-12-22T07:32:15+00:00",
@@ -12551,6 +12701,16 @@
   "title": "Client Advisor, WM APAC CH, South East Asia&Japan (in Zurich/ Geneva)",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356025"
  },
+ "ubs:brassring:356042": {
+  "bank": "ubs",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Intern",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356042"
+ },
  "ubs:brassring:356045": {
   "bank": "ubs",
   "detected_at": "2026-12-30T23:38:47+00:00",
@@ -12560,6 +12720,16 @@
   "status": "rejected",
   "title": "2027 Internship - Forward Deployed AI Engineer - Zurich",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=356045"
+ },
+ "ubs:brassring:356046": {
+  "bank": "ubs",
+  "detected_at": "2026-12-31T18:44:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Intern",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356046"
  },
  "ubs:brassring:356051": {
   "bank": "ubs",
