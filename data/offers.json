@@ -12411,6 +12411,36 @@
   "title": "CA Intern",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5131&PageType=JobDetails&jobid=355251"
  },
+ "ubs:brassring:355353": {
+  "bank": "ubs",
+  "detected_at": "2027-01-01T16:43:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Account Manager - Sydney",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355353"
+ },
+ "ubs:brassring:355354": {
+  "bank": "ubs",
+  "detected_at": "2027-01-01T16:43:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Account Manager - Brisbane",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355354"
+ },
+ "ubs:brassring:355356": {
+  "bank": "ubs",
+  "detected_at": "2027-01-01T16:43:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Account Manager - Melbourne",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355356"
+ },
  "ubs:brassring:355420": {
   "bank": "ubs",
   "detected_at": "2026-12-16T20:02:25+00:00",
@@ -12540,6 +12570,16 @@
   "status": "rejected",
   "title": "Group Treasury – Capital Forecasting Specialist",
   "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355682"
+ },
+ "ubs:brassring:355726": {
+  "bank": "ubs",
+  "detected_at": "2027-01-01T16:43:10+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "brassring",
+  "status": "rejected",
+  "title": "Client Account Manager - Perth",
+  "url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=355726"
  },
  "ubs:brassring:355731": {
   "bank": "ubs",
