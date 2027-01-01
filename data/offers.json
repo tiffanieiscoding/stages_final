@@ -7677,6 +7677,16 @@
   "title": "Conseiller patrimonial (F/H)",
   "url": "https://recrutement.bpce.fr/job/conseiller-patrimonial-f-h-5"
  },
+ "natixis:bpce:conseiller-patrimonial-f-h-6": {
+  "bank": "natixis",
+  "detected_at": "2027-01-01T08:15:22+00:00",
+  "filters": "40e7760fbd",
+  "reason": "hors Île-de-France",
+  "source": "bpce",
+  "status": "rejected",
+  "title": "Conseiller Patrimonial F/H",
+  "url": "https://recrutement.bpce.fr/job/conseiller-patrimonial-f-h-6"
+ },
  "natixis:bpce:conseiller-patrimonial-f-h-7": {
   "bank": "natixis",
   "detected_at": "2026-12-18T06:39:44+00:00",
