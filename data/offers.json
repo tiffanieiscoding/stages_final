@@ -1944,6 +1944,16 @@
   "title": "Stage Assistant Payment Product Managers - Global Payments Solutions (f/m/d)",
   "url": "https://apply.careers.hsbc.com/job/PARIS-Stage-Assistant-Payment-Product-Managers-Global-Payments-Solutions-%28fmd%29-75-75116/1380468057/"
  },
+ "hsbc:successfactors:1380932957": {
+  "bank": "hsbc",
+  "detected_at": "2027-01-02T03:28:45+00:00",
+  "filters": "40e7760fbd",
+  "reason": "pas un stage",
+  "source": "successfactors",
+  "status": "rejected",
+  "title": "Transaction Risk Senior Manager - Global Trade Solutions (f/m/d)",
+  "url": "https://apply.careers.hsbc.com/job/PARIS-Transaction-Risk-Senior-Manager-Global-Trade-Solutions-%28fmd%29-75-75116/1380932957/"
+ },
  "lazard:iagora:4774542": {
   "bank": "lazard",
   "detected_at": "2026-12-16T20:02:25+00:00",
